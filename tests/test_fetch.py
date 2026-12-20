@@ -78,10 +78,13 @@ class FetchTest(unittest.TestCase):
     def test_saves_week_and_skips_when_done(self):
         with tempfile.TemporaryDirectory() as d:
             d = Path(d)
-            answers = {"/runs": RUNS, "/categories": {"ok": 1}, "/questions": {"q": 1}}
+            q1 = {"question": {"slug": "q1", "text": "질문 하나"}, "responses": []}
+            answers = {"/runs": RUNS, "/categories": {"ok": 1}, "/questions": q1}
             fetch.run(self.client(answers), [TOPIC], d)
             saved = json.loads((d / "weeks" / "2026-12-13" / "science.json").read_text(encoding="utf-8"))
             self.assertEqual((saved["source"], len(saved["questions"])), ("GenRank.com", 1))
+            index = json.loads((d / "latest.json").read_text(encoding="utf-8"))
+            self.assertEqual(index["topics"][0]["questions"], [{"slug": "q1", "text": "질문 하나"}])
             c = self.client(answers)
             fetch.run(c, [TOPIC], d)
             self.assertEqual(c.calls, 1)  # 이미 받은 주는 /runs만 부름

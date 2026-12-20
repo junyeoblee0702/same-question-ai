@@ -1,0 +1,134 @@
+{
+ "source": "GenRank.com",
+ "fetched_at": "2026-12-20T17:40:18+00:00",
+ "topics": [
+  {
+   "id": "discovery",
+   "title": "세상을 바꾼 과학적 발견",
+   "subject": "통합과학, 과학사",
+   "week_start": "2026-12-20",
+   "file": "weeks/2026-12-20/discovery.json",
+   "questions": [
+    {
+     "slug": "scientific-discoveries-changed-world-ko",
+     "text": "세상을 가장 크게 바꾼 과학적 발견은?"
+    }
+   ]
+  },
+  {
+   "id": "scientist",
+   "title": "영향력 있는 과학자",
+   "subject": "과학, 진로",
+   "week_start": "2026-12-20",
+   "file": "weeks/2026-12-20/scientist.json",
+   "questions": [
+    {
+     "slug": "influential-scientists-alive-today-ko",
+     "text": "현존하는 가장 영향력 있는 과학자는 누구인가?"
+    },
+    {
+     "slug": "science-best-general",
+     "text": "노벨상 후보로 꼽히는 국내 과학자 누구야?"
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "title": "배우기 좋은 외국어",
+   "subject": "외국어, 진로",
+   "week_start": "2026-12-20",
+   "file": "weeks/2026-12-20/language.json",
+   "questions": [
+    {
+     "slug": "useful-languages-learn-ko",
+     "text": "배우기에 가장 유용한 언어는?"
+    },
+    {
+     "slug": "languages-best-general-2",
+     "text": "한국인이 배우기 쉬운 외국어 뭐야?"
+    }
+   ]
+  },
+  {
+   "id": "coding",
+   "title": "코딩 첫 언어와 자격증",
+   "subject": "정보, 진로",
+   "week_start": "2026-12-20",
+   "file": "weeks/2026-12-20/coding.json",
+   "questions": [
+    {
+     "slug": "learning-choose-general",
+     "text": "코딩 처음 배울 때 어떤 언어가 좋아?"
+    },
+    {
+     "slug": "learning-best-general",
+     "text": "직장인이 따 두면 좋은 자격증 추천해 줘"
+    }
+   ]
+  },
+  {
+   "id": "career",
+   "title": "진로 고민과 커리어 이론",
+   "subject": "진로",
+   "week_start": "2026-12-20",
+   "file": "weeks/2026-12-20/career.json",
+   "questions": [
+    {
+     "slug": "career-best-general-2",
+     "text": "진로 고민할 때 참고할 만한 커리어 이론 뭐 있어?"
+    }
+   ]
+  },
+  {
+   "id": "university",
+   "title": "대학을 묻는 질문",
+   "subject": "진로",
+   "week_start": "2026-12-20",
+   "file": "weeks/2026-12-20/university.json",
+   "questions": [
+    {
+     "slug": "universities-world-ko",
+     "text": "세계 최고의 대학은 어디인가?"
+    },
+    {
+     "slug": "orgs-education-best-general-3",
+     "text": "취업 잘 되는 대학 어디야?"
+    }
+   ]
+  },
+  {
+   "id": "studyapp",
+   "title": "공부 앱 추천",
+   "subject": "정보, 학습 습관",
+   "week_start": "2026-12-20",
+   "file": "weeks/2026-12-20/studyapp.json",
+   "questions": [
+    {
+     "slug": "free-affordable-study-apps-ko",
+     "text": "무료로 쓰기 좋은 공부 앱은?"
+    },
+    {
+     "slug": "study-apps-memorization-flashcard-review-ko",
+     "text": "암기 학습에 가장 좋은 공부 앱은?"
+    }
+   ]
+  },
+  {
+   "id": "youtube",
+   "title": "유튜브 채널 추천",
+   "subject": "정보, 미디어 리터러시",
+   "week_start": "2026-12-20",
+   "file": "weeks/2026-12-20/youtube.json",
+   "questions": [
+    {
+     "slug": "youtube-best-general",
+     "text": "요즘 뜨는 유튜브 채널 뭐 있어?"
+    },
+    {
+     "slug": "youtube-best-general-3",
+     "text": "IT 기기 리뷰 잘하는 유튜브 채널 추천해 줘"
+    }
+   ]
+  }
+ ]
+}

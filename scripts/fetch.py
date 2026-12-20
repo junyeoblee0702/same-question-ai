@@ -115,8 +115,12 @@ def write_index(data_dir, topics):
         files = sorted((data_dir / "weeks").glob(f"*/{t['id']}.json"))
         if files:
             week = files[-1].parent.name
-            items.append({"id": t["id"], "title": t["title"], "week_start": week,
-                          "file": f"weeks/{week}/{t['id']}.json"})
+            saved = json.loads(files[-1].read_text(encoding="utf-8"))
+            # 첫 화면이 주제 파일 여덟 개(각 200KB 안팎)를 다 받지 않도록 질문 글만 색인에 옮긴다
+            questions = [{"slug": q["question"]["slug"], "text": q["question"]["text"]}
+                         for q in saved.get("questions", []) if "question" in q]
+            items.append({"id": t["id"], "title": t["title"], "subject": t["subject"], "week_start": week,
+                          "file": f"weeks/{week}/{t['id']}.json", "questions": questions})
     save(data_dir / "latest.json", {
         "source": "GenRank.com",
         "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

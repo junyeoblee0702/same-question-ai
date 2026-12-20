@@ -9,3 +9,4 @@ _local/
 .DS_Store
 Thumbs.db
 _local*
+.claude/

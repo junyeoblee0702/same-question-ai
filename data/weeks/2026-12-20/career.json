@@ -1,0 +1,4796 @@
+{
+ "source": "GenRank.com",
+ "week_start": "2026-12-20",
+ "topic": {
+  "id": "career",
+  "title": "진로 고민과 커리어 이론",
+  "subject": "진로"
+ },
+ "rankings": {
+  "meta": {
+   "api_version": "v2",
+   "language": "ko",
+   "scope": "national",
+   "region_id": null,
+   "methodology_version": "7.2",
+   "week_start": "2026-12-20",
+   "measured_at": null,
+   "generated_at": "2026-12-20T17:32:54.164Z"
+  },
+  "category": {
+   "key": "concepts-career",
+   "name_ko": "커리어 및 직무 개발",
+   "name_en": "Career & Professional Development",
+   "level": 2,
+   "geo_mode": null
+  },
+  "week_start": "2026-12-20",
+  "previous_week": "2026-12-13",
+  "methodology_version": "7.2",
+  "total": 35,
+  "offset": 0,
+  "rankings": [
+   {
+    "id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "slug": "홀랜드의-직업적성-이론",
+    "name": "홀랜드의 직업적성 이론",
+    "rank": 1,
+    "score": 71.883,
+    "previous_rank": 1
+   },
+   {
+    "id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "slug": "수퍼의-전생애-진로발달-이론",
+    "name": "수퍼의 전생애 진로발달 이론",
+    "rank": 2,
+    "score": 59.6053,
+    "previous_rank": 3
+   },
+   {
+    "id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "slug": "계획된-우연-이론",
+    "name": "계획된 우연 이론",
+    "rank": 3,
+    "score": 52.798,
+    "previous_rank": 2
+   },
+   {
+    "id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "slug": "사비카스의-진로-구성-이론",
+    "name": "사비카스의 진로 구성 이론",
+    "rank": 4,
+    "score": 52.6088,
+    "previous_rank": 4
+   },
+   {
+    "id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "slug": "렌트-브라운-해켓의-사회인지-진로이론",
+    "name": "렌트·브라운·해켓의 사회인지 진로이론",
+    "rank": 5,
+    "score": 40.9241,
+    "previous_rank": 5
+   },
+   {
+    "id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+    "slug": "파슨스의-특성-요인-이론",
+    "name": "파슨스의 특성-요인 이론",
+    "rank": 6,
+    "score": 25.7804,
+    "previous_rank": 6
+   },
+   {
+    "id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+    "slug": "고트프레드슨의-제한과-타협-이론",
+    "name": "고트프레드슨의 제한과 타협 이론",
+    "rank": 7,
+    "score": 15.9113,
+    "previous_rank": 9
+   },
+   {
+    "id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+    "slug": "커리어-앵커-career-anchor",
+    "name": "커리어 앵커(Career Anchor)",
+    "rank": 8,
+    "score": 12.4193,
+    "previous_rank": 7
+   },
+   {
+    "id": "76e34cef-72f4-4c54-b193-30580c300593",
+    "slug": "전생애-커리어-관점",
+    "name": "전생애 커리어 관점",
+    "rank": 9,
+    "score": 12.205,
+    "previous_rank": 8
+   },
+   {
+    "id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+    "slug": "크럼볼츠의-우연학습-이론",
+    "name": "크럼볼츠의 우연학습 이론",
+    "rank": 10,
+    "score": 9.2968,
+    "previous_rank": 10
+   }
+  ]
+ },
+ "history": {
+  "meta": {
+   "api_version": "v2",
+   "language": "ko",
+   "scope": "national",
+   "region_id": null,
+   "methodology_version": "7.2",
+   "week_start": "2026-12-20",
+   "measured_at": null,
+   "generated_at": "2026-12-20T17:33:00.901Z"
+  },
+  "category": {
+   "key": "concepts-career",
+   "name_ko": "커리어 및 직무 개발",
+   "name_en": "Career & Professional Development",
+   "level": 2,
+   "geo_mode": null
+  },
+  "weeks": [
+   {
+    "week_start": "2026-11-01",
+    "methodology_version": "4.2"
+   },
+   {
+    "week_start": "2026-11-08",
+    "methodology_version": "4.2"
+   },
+   {
+    "week_start": "2026-11-15",
+    "methodology_version": "4.3"
+   },
+   {
+    "week_start": "2026-11-22",
+    "methodology_version": "4.3"
+   },
+   {
+    "week_start": "2026-11-29",
+    "methodology_version": "4.3"
+   },
+   {
+    "week_start": "2026-12-06",
+    "methodology_version": "7.0"
+   },
+   {
+    "week_start": "2026-12-13",
+    "methodology_version": "7.1"
+   },
+   {
+    "week_start": "2026-12-20",
+    "methodology_version": "7.2"
+   }
+  ],
+  "entities": [
+   {
+    "id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "slug": "홀랜드의-직업적성-이론",
+    "name": "홀랜드의 직업적성 이론",
+    "current_rank": 1
+   },
+   {
+    "id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "slug": "수퍼의-전생애-진로발달-이론",
+    "name": "수퍼의 전생애 진로발달 이론",
+    "current_rank": 2
+   },
+   {
+    "id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "slug": "계획된-우연-이론",
+    "name": "계획된 우연 이론",
+    "current_rank": 3
+   },
+   {
+    "id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "slug": "사비카스의-진로-구성-이론",
+    "name": "사비카스의 진로 구성 이론",
+    "current_rank": 4
+   },
+   {
+    "id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "slug": "렌트-브라운-해켓의-사회인지-진로이론",
+    "name": "렌트·브라운·해켓의 사회인지 진로이론",
+    "current_rank": 5
+   }
+  ],
+  "points": [
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "rank": 1,
+    "score": 80.1655
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "rank": 2,
+    "score": 58.2261
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "rank": 3,
+    "score": 57.4742
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "rank": 4,
+    "score": 39.4572
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "rank": 5,
+    "score": 39.1449
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "rank": 1,
+    "score": 70.2371
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "rank": 2,
+    "score": 61.9635
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "rank": 3,
+    "score": 50.2967
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "rank": 4,
+    "score": 38.2342
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "rank": 5,
+    "score": 35.5709
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "rank": 1,
+    "score": 73.2955
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "rank": 2,
+    "score": 62.9262
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "rank": 3,
+    "score": 51.8659
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "rank": 4,
+    "score": 40.3487
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "rank": 5,
+    "score": 35.5601
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "rank": 1,
+    "score": 68.4959
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "rank": 2,
+    "score": 62.3632
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "rank": 3,
+    "score": 56.1456
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "rank": 4,
+    "score": 40.8464
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "rank": 5,
+    "score": 34.4591
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "rank": 1,
+    "score": 67.4036
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "rank": 2,
+    "score": 62.1191
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "rank": 3,
+    "score": 54.883
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "rank": 4,
+    "score": 42.487
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "rank": 5,
+    "score": 35.0993
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "rank": 1,
+    "score": 70.4474
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "rank": 2,
+    "score": 61.0129
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "rank": 3,
+    "score": 60.203
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "rank": 4,
+    "score": 47.1715
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "rank": 5,
+    "score": 36.9957
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "rank": 1,
+    "score": 67.9268
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "rank": 2,
+    "score": 61.6292
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "rank": 3,
+    "score": 59.5778
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "rank": 4,
+    "score": 54.0986
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "rank": 5,
+    "score": 40.7017
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "rank": 1,
+    "score": 71.883
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "rank": 2,
+    "score": 59.6053
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "rank": 3,
+    "score": 52.798
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "rank": 4,
+    "score": 52.6088
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "rank": 5,
+    "score": 40.9241
+   }
+  ]
+ },
+ "matrix": {
+  "meta": {
+   "api_version": "v2",
+   "language": "ko",
+   "scope": "national",
+   "region_id": null,
+   "methodology_version": "7.2",
+   "week_start": "2026-12-20",
+   "measured_at": null,
+   "generated_at": "2026-12-20T17:33:07.580Z"
+  },
+  "category": {
+   "key": "concepts-career",
+   "name_ko": "커리어 및 직무 개발",
+   "name_en": "Career & Professional Development",
+   "level": 2,
+   "geo_mode": null
+  },
+  "window": {
+   "from_week": "2026-11-29",
+   "to_week": "2026-12-20"
+  },
+  "surfaces": [
+   {
+    "model_id": "openai/gpt-6-luna",
+    "name": "GPT-6 Luna",
+    "role": "scored",
+    "weight": 25
+   },
+   {
+    "model_id": "serpapi/naver-ai-overview",
+    "name": "Naver AI Briefing",
+    "role": "scored",
+    "weight": 23
+   },
+   {
+    "model_id": "anthropic/claude-haiku-5.5",
+    "name": "Claude Haiku 5.5",
+    "role": "scored",
+    "weight": 19
+   },
+   {
+    "model_id": "google/gemini-3.5-flash-lite",
+    "name": "Gemini 3.5 Flash-Lite",
+    "role": "scored",
+    "weight": 16
+   },
+   {
+    "model_id": "serpapi/google-ai-overview",
+    "name": "Google AI Overviews",
+    "role": "scored",
+    "weight": 9
+   },
+   {
+    "model_id": "serpapi/naver-ai-mode",
+    "name": "Naver AI Tab",
+    "role": "scored",
+    "weight": 8
+   }
+  ],
+  "rows": [
+   {
+    "id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+    "slug": "홀랜드의-직업적성-이론",
+    "name": "홀랜드의 직업적성 이론",
+    "rank": 1,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 17
+    }
+   },
+   {
+    "id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+    "slug": "수퍼의-전생애-진로발달-이론",
+    "name": "수퍼의 전생애 진로발달 이론",
+    "rank": 2,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 2
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 4
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 19
+    }
+   },
+   {
+    "id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+    "slug": "계획된-우연-이론",
+    "name": "계획된 우연 이론",
+    "rank": 3,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 2
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 3
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 4
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 20
+    }
+   },
+   {
+    "id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+    "slug": "사비카스의-진로-구성-이론",
+    "name": "사비카스의 진로 구성 이론",
+    "rank": 4,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 3
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 4
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 19
+    }
+   },
+   {
+    "id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+    "slug": "렌트-브라운-해켓의-사회인지-진로이론",
+    "name": "렌트·브라운·해켓의 사회인지 진로이론",
+    "rank": 5,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 4
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 13
+    }
+   },
+   {
+    "id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+    "slug": "파슨스의-특성-요인-이론",
+    "name": "파슨스의 특성-요인 이론",
+    "rank": 6,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 2
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 3
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 2
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 7
+    }
+   },
+   {
+    "id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+    "slug": "고트프레드슨의-제한과-타협-이론",
+    "name": "고트프레드슨의 제한과 타협 이론",
+    "rank": 7,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 6
+    }
+   },
+   {
+    "id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+    "slug": "커리어-앵커-career-anchor",
+    "name": "커리어 앵커(Career Anchor)",
+    "rank": 8,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 3
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 6
+    }
+   },
+   {
+    "id": "76e34cef-72f4-4c54-b193-30580c300593",
+    "slug": "전생애-커리어-관점",
+    "name": "전생애 커리어 관점",
+    "rank": 9,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 3
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 3
+    }
+   },
+   {
+    "id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+    "slug": "크럼볼츠의-우연학습-이론",
+    "name": "크럼볼츠의 우연학습 이론",
+    "rank": 10,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 2
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 24,
+     "mentions": 3
+    }
+   }
+  ]
+ },
+ "citations": {
+  "meta": {
+   "api_version": "v2",
+   "language": "ko",
+   "scope": "national",
+   "region_id": null,
+   "methodology_version": "7.2",
+   "week_start": "2026-12-20",
+   "measured_at": null,
+   "generated_at": "2026-12-20T17:33:14.533Z"
+  },
+  "category": {
+   "key": "concepts-career",
+   "name_ko": "커리어 및 직무 개발",
+   "name_en": "Career & Professional Development",
+   "level": 2,
+   "geo_mode": null
+  },
+  "week_start": "2026-12-20",
+  "weeks": [
+   "2026-12-20",
+   "2026-12-13",
+   "2026-12-06",
+   "2026-11-29",
+   "2026-11-22",
+   "2026-11-15",
+   "2026-11-08",
+   "2026-11-01",
+   "2026-10-25",
+   "2026-08-30",
+   "2026-07-26",
+   "2026-05-17"
+  ],
+  "answers": [
+   {
+    "model_id": "openai/gpt-6-luna",
+    "asked": 1,
+    "answers": 1,
+    "cited_answers": 1
+   },
+   {
+    "model_id": "serpapi/naver-ai-overview",
+    "asked": 1,
+    "answers": 1,
+    "cited_answers": 1
+   },
+   {
+    "model_id": "anthropic/claude-haiku-5.5",
+    "asked": 1,
+    "answers": 1,
+    "cited_answers": 0
+   },
+   {
+    "model_id": "google/gemini-3.5-flash-lite",
+    "asked": 1,
+    "answers": 1,
+    "cited_answers": 1
+   },
+   {
+    "model_id": "serpapi/google-ai-overview",
+    "asked": 1,
+    "answers": 1,
+    "cited_answers": 0
+   },
+   {
+    "model_id": "serpapi/naver-ai-mode",
+    "asked": 1,
+    "answers": 1,
+    "cited_answers": 1
+   }
+  ],
+  "types": [
+   {
+    "type": "portal",
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "type": "social",
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "type": "community",
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "type": "directory",
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "type": "shopping",
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "type": "reference",
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "type": "public",
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "type": "other",
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   }
+  ],
+  "domains": [
+   {
+    "domain": "blog.naver.com",
+    "type": "portal",
+    "responses": 2,
+    "questions": 1,
+    "models": 2,
+    "urls": [
+     {
+      "url": "https://blog.naver.com/est_kim/224402563066",
+      "title": "[심리학 논문] 직업 선택에 정답이 있을까? ‘커리어 지혜’와 일의 의미",
+      "responses": 1
+     },
+     {
+      "url": "https://blog.naver.com/g_rain_/224481697393",
+      "title": "Savickas의 경력구성 이론",
+      "responses": 1
+     }
+    ],
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "domain": "avys.omu.edu.tr",
+    "type": "other",
+    "responses": 1,
+    "questions": 1,
+    "models": 1,
+    "urls": [
+     {
+      "url": "https://avys.omu.edu.tr/storage/app/public/aysenur/139568/LentBrownHackett1994.pdf#page=2",
+      "title": "fut10b0.PDF",
+      "responses": 1
+     }
+    ],
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "domain": "djh20.tistory.com",
+    "type": "portal",
+    "responses": 1,
+    "questions": 1,
+    "models": 1,
+    "urls": [
+     {
+      "url": "https://djh20.tistory.com/8554068",
+      "title": "tistory.com",
+      "responses": 1
+     }
+    ],
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "domain": "genrank.com",
+    "type": "other",
+    "responses": 1,
+    "questions": 1,
+    "models": 1,
+    "urls": [
+     {
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B3%84%ED%9A%8D%EB%90%9C-%EC%9A%B0%EC%97%B0-%EC%9D%B4%EB%A1%A0",
+      "title": "계획된 우연 이론: GenRank.com 순위 | GenRank.com",
+      "responses": 1
+     },
+     {
+      "url": "https://www.genrank.com/ko-kr/e/%ED%99%80%EB%9E%9C%EB%93%9C%EC%9D%98-%EC%A7%81%EC%97%85%EC%A0%81%EC%84%B1-%EC%9D%B4%EB%A1%A0",
+      "title": "홀랜드의 직업적성 이론: GenRank.com 순위 | GenRank.com",
+      "responses": 1
+     }
+    ],
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "domain": "journals.sagepub.com",
+    "type": "other",
+    "responses": 1,
+    "questions": 1,
+    "models": 1,
+    "urls": [
+     {
+      "url": "https://journals.sagepub.com/doi/10.1177/1069072708328861",
+      "title": "The Happenstance Learning Theory",
+      "responses": 1
+     }
+    ],
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "domain": "marksavickas.com",
+    "type": "other",
+    "responses": 1,
+    "questions": 1,
+    "models": 1,
+    "urls": [
+     {
+      "url": "https://www.marksavickas.com/files/1_Savickas_bio/Interviews/Savickas%20Publications/Book%20Chapters/Theory_and_Practice_of_Career_Construction.pdf#page=1",
+      "title": "Savickas, M. L. (2005). The theory and practice of career construction. In S. D. Brown & R. W. Lent (Eds.) *Career Development and Counseling: Putting Theory and Research to Work* (pp. 42-70). Hoboken, NJ: John Wiley & Sons.",
+      "responses": 1
+     }
+    ],
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "domain": "sciencedirect.com",
+    "type": "reference",
+    "responses": 1,
+    "questions": 1,
+    "models": 1,
+    "urls": [
+     {
+      "url": "https://www.sciencedirect.com/science/article/pii/0001879180900561",
+      "title": "A life-span, life-space approach to career development",
+      "responses": 1
+     }
+    ],
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "domain": "tahatu.govt.nz",
+    "type": "other",
+    "responses": 1,
+    "questions": 1,
+    "models": 1,
+    "urls": [
+     {
+      "url": "https://tahatu.govt.nz/career-practice-hub/best-practice/career-theories-and-models/hollands-theory-of-career-choice",
+      "title": "Holland’s theory of career choice",
+      "responses": 1
+     }
+    ],
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   },
+   {
+    "domain": "youtube.com",
+    "type": "social",
+    "responses": 1,
+    "questions": 1,
+    "models": 1,
+    "urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=SdKJOn1lC6s",
+      "title": null,
+      "responses": 1
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=tLs6GzUkGuc",
+      "title": null,
+      "responses": 1
+     }
+    ],
+    "by_model": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "responses": 1,
+      "questions": 1,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "responses": 0,
+      "questions": 0,
+      "answers": 1
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": "2026-12-19T15:43:15.877+00:00",
+    "generated_at": "2026-12-20T17:33:21.666Z"
+   },
+   "question": {
+    "id": "5ad20f9a-1092-4310-b08b-12d466d9d12b",
+    "slug": "career-best-general-2",
+    "text": "진로 고민할 때 참고할 만한 커리어 이론 뭐 있어?",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": null,
+    "categories": [
+     "concepts-career"
+    ]
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "provider": "Anthropic",
+     "weight": 0.19,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "provider": "Google",
+     "weight": 0.16,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "provider": "OpenAI",
+     "weight": 0.25,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "provider": "Google",
+     "weight": 0.09,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "provider": "Naver",
+     "weight": 0.08,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "provider": "Naver",
+     "weight": 0.23,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "measured_at": "2026-12-19T15:43:05.472+00:00",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "진로 고민에 참고할 만한 대표적인 커리어 이론은 다음과 같아요.\n\n**1. 홀랜드의 성격-직업 적합성 이론 (RIASEC)**\n사람의 성향을 현실형(R), 탐구형(I), 예술형(A), 사회형(S), 진취형(E), 관습형(C) 여섯 유형으로 나누고, 자신의 유형과 맞는 직업 환경을 찾도록 돕습니다. 한국의 커리어넷 같은 진로 검사에도 이 틀이 많이 쓰여요. 좋아하는 활동과 성향을 정리하고 싶을 때 적합합니다.\n\n**2. 수퍼의 생애 진로발달 이론**\n진로는 한 번 정하고 끝나는 게 아니라 성장, 탐색, 확립, 유지, 쇠퇴의 단계를 거치며 평생 이어진다고 봅니다. 여러 역할(학생, 직장인, 부모 등)의 균형도 함께 고려합니다. 지금 선택이 인생 전체에서 어떤 의미인지 생각할 때 도움이 됩니다.\n\n**3. 사회인지 진로이론 (SCCT, Lent·Brown·Hackett)**\n자기효능감, 결과 기대, 개인적 목표가 흥미와 선택, 수행에 어떻게 영향을 주는지 설명합니다. \"나는 이걸 잘 해낼 수 있을까?\"라는 불안이 클 때 특히 유용합니다.\n\n**4. 크럼볼츠의 우연학습 이론 (Happenstance Learning Theory)**\n진로는 계획대로만 가지 않으며, 우연한 사건과 경험을 기회로 바꾸는 태도가 중요하다고 봅니다. 완벽한 답을 찾아야 한다는 부담을 줄여주고, 호기심과 시도를 장려합니다.\n\n**5. 사비카스의 진로 구성 이론 (Career Construction Theory)**\n사람은 자신의 이야기를 만들어 가며 진로를 구성한다고 봅니다. 자신의 강점, 가치, 삶의 이야기를 말로 정리하는 방식으로 접근하므로, 방향을 잘 모르겠을 때 자기 서사를 돌아보기에 좋습니다.\n\n**6. 고트프레드슨의 제한과 타협 이론 (Gottfredson)**\n아이들은 성별, 사회적 위치 등에 따라 가능한 직업의 범위를 점차 좁히고, 이후 현실적인 조건에 맞춰 타협한다고 설명합니다. 내가 어떤 기준으로 선택지를 지워 왔는지 점검하고 싶을 때 참고할 만합니다.\n\n**7. 샤인의 커리어 앵커 (Career Anchors)**\n직업을 선택할 때 놓지 않으려는 핵심 가치나 동기(전문성, 관리, 자율성, 안정, 창업, 봉사, 도전, 삶의 균형 등)를 찾는 개념입니다. 같은 직업이라도 무엇을 중요하게 여기는지에 따라 만족도가 달라진다는 점을 알려줍니다.\n\n**8. 파슨스의 특성-요인 이론 (Trait and Factor)**\n자신의 특성(적성, 흥미, 성격)을 파악하고 직업의 요구 조건과 매칭하는 가장 기본적인 틀입니다. 다른 이론들의 출발점으로 볼 수 있어요.\n\n**9. 혼란 이론 (Chaos Theory of Careers, Pryor·Bright)**\n진로는 예측 불가능한 요인들이 얽힌 복잡한 체계라서, 직선적인 계획보다 유연한 적응이 필요하다고 봅니다. 계획을 세워도 자꾸 틀어질 때 위안이 될 수 있어요.\n\n**활용 팁**\n- 흥미와 적성이 막막하다면 → 홀랜드 이론과 커리어넷 검사\n- 불안과 자신감 부족이 크다면 → 사회인지 진로이론\n- 완벽한 계획에 대한 부담이 크다면 → 우연학습 이론, 혼란 이론\n- 가치관과 삶의 방향이 헷갈린다면 → 커리어 앵커, 진로 구성 이론\n\n원하시면 지금 고민이 어떤 상황인지(학생인지, 이직을 고민하는지 등) 알려주세요. 그에 맞는 이론과 생각해 볼 질문을 더 구체적으로 정리해 드릴게요.",
+     "entities": [
+      {
+       "id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+       "slug": "홀랜드의-직업적성-이론",
+       "name": "홀랜드의 직업적성 이론",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+       "slug": "커리어넷",
+       "name": "커리어넷",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+       "slug": "수퍼의-전생애-진로발달-이론",
+       "name": "수퍼의 전생애 진로발달 이론",
+       "rank": 3,
+       "role": "answer"
+      },
+      {
+       "id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+       "slug": "렌트-브라운-해켓의-사회인지-진로이론",
+       "name": "렌트·브라운·해켓의 사회인지 진로이론",
+       "rank": 4,
+       "role": "answer"
+      },
+      {
+       "id": "af971aab-3ed9-4669-99fb-283722620c9e",
+       "slug": "크럼볼츠의-우연학습-이론-happenstance-learning-theory",
+       "name": "크럼볼츠의 우연학습 이론 (Happenstance Learning Theory)",
+       "rank": 5,
+       "role": "answer"
+      },
+      {
+       "id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+       "slug": "사비카스의-진로-구성-이론",
+       "name": "사비카스의 진로 구성 이론",
+       "rank": 6,
+       "role": "answer"
+      },
+      {
+       "id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+       "slug": "고트프레드슨의-제한과-타협-이론",
+       "name": "고트프레드슨의 제한과 타협 이론",
+       "rank": 7,
+       "role": "answer"
+      },
+      {
+       "id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+       "slug": "커리어-앵커-career-anchor",
+       "name": "커리어 앵커(Career Anchor)",
+       "rank": 8,
+       "role": "answer"
+      },
+      {
+       "id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+       "slug": "파슨스의-특성-요인-이론",
+       "name": "파슨스의 특성-요인 이론",
+       "rank": 9,
+       "role": "answer"
+      },
+      {
+       "id": "790042a1-106a-459b-b2a9-1e08841665c9",
+       "slug": "혼란-이론-chaos-theory-of-careers-pryor-bright",
+       "name": "혼란 이론 (Chaos Theory of Careers, Pryor·Bright)",
+       "rank": 10,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "measured_at": "2026-12-19T15:43:09.231+00:00",
+     "week_start": "2026-12-20",
+     "route": "openrouter",
+     "search_location": null,
+     "response_text": "진로를 고민할 때 심리학, 사회학, 경영학 등 다양한 학문적 바탕에서 검증된 **대표적인 커리어(진로) 이론**들을 참고하면 내 상황을 객관적으로 분석하는 데 큰 도움이 됩니다. \n\n가장 널리 쓰이고 실용적인 5가지 커리어 이론을 소개해 드릴게요.\n\n---\n\n### 1. 홀랜드의 성격유형 이론 (RIASEC) — *\"나는 어떤 사람인가?\"*\n가장 대중적이고 취업 센터 등에서 흔히 접하는 이론입니다. 존 홀랜드(John Holland)는 **사람의 성격에 따라 어울리는 직업 환경이 따로 있다**고 보았어요. \n* **핵심 내용:** 개인의 성격을 6가지 유형(**R**얼실형, **I**탐구형, **A**예술형, **S**사회형, **E**진취형, **C**관습형)으로 나누고, 직업 환경도 이와 같은 6가지 유형으로 분류합니다. 내 성격 유형과 일치하는 환경에 속할 때 직업 만족도가 가장 높다고 봅니다.\n* **언제 참고하면 좋을까?:** \"내가 대체 어떤 성향인지\", \"내 성격에 어떤 직무가 맞을지\" 감이 전혀 안 잡힐 때 워크넷(Worknet) 등의 **'홀랜드 직업적성검사(RIASEC)'**를 함께 해보며 방향을 잡기 좋습니다.\n\n### 2. 슈퍼의 전 생애·생애공간 이론 (Donald Super) — *\"내 인생의 주기와 역할은?\"*\n진로는 단 한 번의 선택이 아니라, **태어나서 죽을 때까지 이어지는 평생의 발달 과정**이라는 관점입니다.\n* **핵심 내용:** \n  * **생애 단계:** 인간은 성장기 ➔ 탐색기 ➔ 확립기 ➔ 유지기 ➔ 쇠퇴기의 단계를 거치며 진로가 계속 변화합니다.\n  * **생애 공간:** 우리는 직업인뿐만 아니라 학생, 자녀, 부모, 시민, 여가인 등 **다양한 역할의 무지개**를 동시에 살아가며, 이 역할들 간의 조화가 중요하다고 말합니다.\n* **언제 참고하면 좋을까?:** \"지금 나이가 몇인데 이 진로를 고민해도 되나?\", 혹은 \"일과 삶(워라밸)의 균형이 왜 자꾸 흔들리지?\" 하는 **인생 전반의 타이밍과 삶의 역할**에 대해 고민이 될 때 시야를 넓혀줍니다.\n\n### 3. 크럼볼츠의 사회학습 진로이론 (John Krumboltz) — *\"우연을 기회로 만드는 법\"*\n현실을 살다 보면 계획대로 안 되는 일이 훨씬 많죠. 이 이론은 **우연한 사건이나 경험이 어떻게 내 커리어를 만드는지** 설명합니다.\n* **핵심 내용:** 우리의 진로는 유전적 요인, 환경적 조건, 그리고 수많은 **학습 경험**에 의해 결정됩니다. 특히 예기치 않게 일어난 '우연한 사건(Bad/Good luck)'을 그냥 흘려보내지 않고, 호기심을 갖고 시도하며 기회로 바꾸는 **'계획된 우연(Planned Happenstance)'** 능력을 강조합니다.\n* **언제 참고하면 좋을까?:** \"인생이 뜻대로 안 풀린다\", \"계획을 세우는 게 무슨 의미가 있나\" 회의감이 들 때, **우연히 마주친 일이나 실패를 새로운 커리어의 단초**로 해석하고 싶을 때 유용합니다.\n\n### 4. 사비츠키의 진로구성 이론 (Mark Savickas) — *\"내 인생의 주인공은 나, 내 이야기를 쓰자\"*\n최근 커리어 상담에서 가장 주목받는 **현대적·구성주의적 이론**입니다. \n* **핵심 내용:** 직업은 남이 찾아주는 것이 아니라, **내 삶의 스토리(이야기)를 통해 스스로 만들어가는 것**입니다. \"내가 왜 이 일에 끌리는지\", \"내 삶에서 가장 반복되는 고난이나 관심사는 무엇인지\"를 자소서나 면접처럼 나의 서사(Narrative)로 엮어내어 진로를 정합니다.\n* **언제 참고하면 좋을까?:** 단순한 적성 검사 결과에 만족하지 못하고, **\"나는 살아오면서 무엇에 가슴이 뛰었지?\", \"내 경험들을 어떻게 하나의 커리어 스토리로 엮어야 할지\"** 깊이 있는 자기 성찰이 필요할 때 좋습니다.\n\n### 5.갓프레드슨의 제한과 타협 이론 (Linda Gottfredson) — *\"나는 왜 특정 직업을 배제했을까?\"*\n우리가 진로를 고민할 때 **스스로 선택의 폭을 좁히는 심리적 기제**를 설명하는 이론입니다.\n* **핵심 내용:** 아이들은 성장하면서 직업에 대한 '성역할(남성적/여성적 일)', '사회적 지위(명성)', '자신의 능력' 등에 비추어 볼 때 **\"저건 내 세계가 아니야\"라며 스스로 가능성들을 걸러내고(제한)**, 현실과 타협하며 직업을 좁혀나간다고 봅니다.\n* **언제 참고하면 좋을까?:** 혹시 내가 **\"내셔널 브랜드나 대기업만 봐야 해\", \"이 성적으로는 이 직업은 못 가\"** 같은 사회적 편견이나 스스로의 한계선 때문에 진짜 원하는 길을 무의식적으로 포기하고 있는 건 아닌지 점검해 보고 싶을 때 참고하기 좋습니다.\n\n---\n\n💡 **추천 활용법:**\n* 내 성향이 궁금하다면 ➔ **1번(홀랜드)**\n* 지금 내 인생 시기에 맞는 고민인지 알고 싶다면 ➔ **2번(슈퍼)**\n* 뜻밖의 방황이나 이직 위기를 겪고 있다면 ➔ **3번(크럼볼츠)**\n* 내 인생 전체를 관통하는 의미 있는 일을 찾고 싶다면 ➔ **4번(사비츠키)**\n\n이 중 지금 본인의 가장 큰 고민과 결이 비슷한 이론부터 하나씩 파고들어 보면 생각보다 명확한 힌트를 얻으실 수 있을 거예요!",
+     "entities": [
+      {
+       "id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+       "slug": "홀랜드의-직업적성-이론",
+       "name": "홀랜드의 직업적성 이론",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+       "slug": "워크넷-worknet",
+       "name": "워크넷 (WorkNet)",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+       "slug": "수퍼의-전생애-진로발달-이론",
+       "name": "수퍼의 전생애 진로발달 이론",
+       "rank": 3,
+       "role": "answer"
+      },
+      {
+       "id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+       "slug": "크럼볼츠의-사회학습-이론",
+       "name": "크럼볼츠의 사회학습 이론",
+       "rank": 4,
+       "role": "answer"
+      },
+      {
+       "id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+       "slug": "사비츠키의-진로구성-이론",
+       "name": "사비츠키의 진로구성 이론",
+       "rank": 5,
+       "role": "answer"
+      },
+      {
+       "id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+       "slug": "고트프레드슨의-제한과-타협-이론",
+       "name": "고트프레드슨의 제한과 타협 이론",
+       "rank": 6,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://djh20.tistory.com/8554068",
+       "domain": "djh20.tistory.com",
+       "title": "tistory.com",
+       "type": "portal"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=tLs6GzUkGuc",
+       "domain": "youtube.com",
+       "title": "youtube.com",
+       "type": "social"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=SdKJOn1lC6s",
+       "domain": "youtube.com",
+       "title": "youtube.com",
+       "type": "social"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "measured_at": "2026-12-19T15:43:15.877+00:00",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "있어. 진로 고민은 “나한테 딱 맞는 직업 하나 찾기”보다, 여러 렌즈로 나눠 보면 훨씬 정리하기 쉬워. 대표적인 이론 몇 가지를 소개할게.\n\n1. **홀랜드의 RIASEC 이론 — 어떤 활동·환경이 잘 맞을까?**  \n   사람과 직업 환경을 현실형(R), 탐구형(I), 예술형(A), 사회형(S), 진취형(E), 관습형(C)으로 살펴봐. “어떤 직업이 내 유형이지?”보다 **어떤 일을 할 때 흥미가 생기고, 어떤 환경에서 편한지** 생각하는 출발점으로 좋아. 다만 유형 검사 결과가 직업을 정해 주는 건 아니야. ([tahatu.govt.nz](https://tahatu.govt.nz/career-practice-hub/best-practice/career-theories-and-models/hollands-theory-of-career-choice?utm_source=openai))\n\n2. **사회인지 진로이론(SCCT) — 할 수 있다는 믿음과 주변 조건은 어떨까?**  \n   진로 선택에 **자기효능감(내가 해낼 수 있다는 믿음), 결과 기대(하면 무엇을 얻을지), 목표**, 그리고 주변의 지원·제약이 함께 작용한다고 봐. “관심은 있는데 실력이 부족한 것 같아” 또는 “하고 싶지만 현실 여건이 걸려”라는 고민에 유용해. ([avys.omu.edu.tr](https://avys.omu.edu.tr/storage/app/public/aysenur/139568/LentBrownHackett1994.pdf?utm_source=openai#page=2))\n\n3. **수퍼의 생애진로발달 이론 — 지금 내 삶에서 진로는 어떤 자리일까?**  \n   진로를 직업 하나가 아니라, 삶에 걸쳐 바뀌는 **자기개념과 여러 역할의 흐름**으로 봐. 학생·직장인·가족 구성원처럼 동시에 맡는 역할과 삶의 우선순위를 함께 고려할 때 도움이 돼. “이 일이 좋은가?”뿐 아니라 “지금 내 삶과 맞는가?”를 묻게 해줘. ([sciencedirect.com](https://www.sciencedirect.com/science/article/pii/0001879180900561?utm_source=openai))\n\n4. **크럼볼츠의 계획된 우연·학습 관점 — 일단 작게 해보며 가능성을 넓힐까?**  \n   진로를 미리 완벽하게 결정하기보다, 여러 활동을 해보고 그 경험에서 배우며 예상치 못한 기회를 포착하는 접근이야. 확신이 없을 때 **현직자 인터뷰, 짧은 프로젝트, 체험·수업**처럼 부담 적은 탐색을 해보는 데 잘 맞아. ([journals.sagepub.com](https://journals.sagepub.com/doi/10.1177/1069072708328861?utm_source=openai))\n\n5. **사빅카스의 진로구성 이론 — 내 경험을 관통하는 이야기는 뭘까?**  \n   과거 경험과 중요하게 여기는 가치를 엮어, 내가 어떤 의미의 일을 만들어가고 싶은지 살펴봐. “반복해서 끌렸던 주제는 뭐지?”, “어떤 순간에 내가 중요하게 여기는 걸 잘 발휘했지?” 같은 질문이 어울려. ([marksavickas.com](https://www.marksavickas.com/files/1_Savickas_bio/Interviews/Savickas%20Publications/Book%20Chapters/Theory_and_Practice_of_Career_Construction.pdf?utm_source=openai#page=1))\n\n**빠르게 적용하려면** 아래 질문을 각각 하나씩 적어봐.\n\n- 내가 자주 즐기거나 잘하는 활동은? *(RIASEC)*\n- 관심은 있지만 망설이는 이유는 능력 걱정, 결과 걱정, 현실 제약 중 무엇일까? *(SCCT)*\n- 진로가 내 생활·가족·건강·시간과 어떻게 맞아야 할까? *(수퍼)*\n- 다음 2주 안에 작게 시험해볼 수 있는 경험은? *(크럼볼츠)*\n- 내 경험에서 반복해서 중요했던 가치나 주제는? *(사빅카스)*\n\n하나의 이론으로 정답을 찾기보다는, **RIASEC으로 흥미를 살피고 → SCCT로 장벽을 나누고 → 작은 경험으로 검증하는 방식**으로 섞어 쓰면 실용적이야.",
+     "entities": [
+      {
+       "id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+       "slug": "홀랜드의-직업적성-이론",
+       "name": "홀랜드의 직업적성 이론",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+       "slug": "렌트-브라운-해켓의-사회인지-진로이론",
+       "name": "렌트·브라운·해켓의 사회인지 진로이론",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+       "slug": "수퍼의-전생애-진로발달-이론",
+       "name": "수퍼의 전생애 진로발달 이론",
+       "rank": 3,
+       "role": "answer"
+      },
+      {
+       "id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+       "slug": "크럼볼츠의-계획된-우연-학습-관점",
+       "name": "크럼볼츠의 계획된 우연·학습 관점",
+       "rank": 4,
+       "role": "answer"
+      },
+      {
+       "id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+       "slug": "사비카스의-진로-구성-이론",
+       "name": "사비카스의 진로 구성 이론",
+       "rank": 5,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://tahatu.govt.nz/career-practice-hub/best-practice/career-theories-and-models/hollands-theory-of-career-choice",
+       "domain": "tahatu.govt.nz",
+       "title": "Holland’s theory of career choice",
+       "type": "other"
+      },
+      {
+       "url": "https://avys.omu.edu.tr/storage/app/public/aysenur/139568/LentBrownHackett1994.pdf#page=2",
+       "domain": "avys.omu.edu.tr",
+       "title": "fut10b0.PDF",
+       "type": "other"
+      },
+      {
+       "url": "https://www.sciencedirect.com/science/article/pii/0001879180900561",
+       "domain": "sciencedirect.com",
+       "title": "A life-span, life-space approach to career development",
+       "type": "reference"
+      },
+      {
+       "url": "https://journals.sagepub.com/doi/10.1177/1069072708328861",
+       "domain": "journals.sagepub.com",
+       "title": "The Happenstance Learning Theory",
+       "type": "other"
+      },
+      {
+       "url": "https://www.marksavickas.com/files/1_Savickas_bio/Interviews/Savickas%20Publications/Book%20Chapters/Theory_and_Practice_of_Career_Construction.pdf#page=1",
+       "domain": "marksavickas.com",
+       "title": "Savickas, M. L. (2005). The theory and practice of career construction. In S. D. Brown & R. W. Lent (Eds.) *Career Development and Counseling: Putting Theory and Research to Work* (pp. 42-70). Hoboken, NJ: John Wiley & Sons.",
+       "type": "other"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "measured_at": "2026-12-19T15:43:07.904+00:00",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "진로 고민할 때 방향을 잡는 데 실질적인 도움이 되는 대표적인 4가지 커리어 이론을 추천합니다. 본인의 현재 상황(취업 준비, 이직, 번아웃 등)에 맞는 이론을 골라 적용해 보세요.\n\n## 1. 계획된 우연 이론 (Planned Happenstance) - 크럼볼츠\n\n\"진로의 80%는 우연한 기회에서 결정된다\"는 이론입니다.\n\n- 핵심 내용: 완벽한 계획을 세우려다 아무것도 못 하는 것보다, 호기심을 갖고 일단 행동하며 예상치 못한 기회를 잡는 태도가 중요하다고 봅니다.\n\n- 활용 팁: '내 길이 맞나?'라며 머릿속으로만 고민하기보다, 관심 가는 분야의 세미나 참석, 사이드 프로젝트, 커피챗 등 작은 시도를 먼저 해보는 것이 해답이 됩니다.\n\n- 추천 대상: 하고 싶은 게 너무 없거나, 반대로 너무 많아서 시작조차 못 하는 분\n\n## 2. 홀랜드의 직업흥미이론 (RIASEC)\n\n사람의 성격과 흥미를 6가지 유형(현실형, 탐구형, 예술형, 사회형, 진취형, 관습형)으로 나누어 잘 맞는 직업군을 찾는 이론입니다.\n\n- 핵심 내용: 개인의 성향과 직업 환경이 일치할 때 직무 만족도와 성과가 가장 높다고 봅니다.\n\n- 활용 팁: 한국고용정보원의 워크넷 직업선호도검사 _CqYma4KsLeuawbkPtOuvmAM_31 를 무료로 받아보시면 자신의 RIASEC 코드와 추천 직업을 바로 확인할 수 있습니다.\n\n- 추천 대상: 객관적인 검사를 통해 나와 잘 맞는 직무 리스트를 추려보고 싶은 분\n\n## 3. 커리어 앵커 (Career Anchor) - 에드거 샤인\n\n커리어 선택 시 절대 포기할 수 없는 나만의 핵심 가치관(닻)을 찾는 이론입니다.\n\n- 핵심 내용: 전문성, 관리 능력, 자율성, 안정성, 창업 창의성, 봉사, 도전, 라이프스타일이라는 8가지 앵커 중 나에게 가장 중요한 1~2가지를 파악합니다.\n\n- 활용 팁: 연봉이 높아도 '자율성'이 앵커인 사람은 수직적인 조직에서 버티기 어렵습니다. 선택의 기로에서 내가 무엇을 절대 양보할 수 없는지 우선순위를 매겨보세요.\n\n- 추천 대상: 이직을 고민 중이거나, 두 가지 선택지(예: 대기업 vs 스타트업) 사이에서 갈등하는 분\n\n## 4. 프로티언 커리어 (Protean Career) - 더글러스 홀\n\n변화하는 환경에 맞춰 스스로 커리어를 주도하고 변형해 나가는 태도를 강조하는 현대적 이론입니다.\n\n- 핵심 내용: 평생직장 개념이 사라진 시대에, 조직이 정해준 승진 트랙이 아니라 개인의 심리적 성공(자아실현, 일과 삶의 균형 등) 을 기준으로 경력을 설계합니다.\n\n- 활용 팁: 특정 회사에 소속된 직함이 아니라, 어디서든 통하는 나만의 핵심 역량(Skill-set)을 쌓는 데 집중해야 합니다.\n\n- 추천 대상: 현재 직무의 미래가 불안하거나, N잡·프리랜서 등 주도적인 커리어를 꿈꾸는 분\n\n## 한눈에 보는 추천 가이드\n\n현재 나의 고민 상태 | 추천 이론 | 핵심 행동\n\n\"뭘 해야 할지 전혀 모르겠어요\" | 계획된 우연 이론 | 작게라도 일단 경험하고 부딪혀보기\n\n\"내 성격에 맞는 직업을 찾고 싶어요\" | 홀랜드 직업흥미이론 | 직업선호도 검사로 적합 직무 파악하기\n\n\"A와 B 중 어디로 갈지 고민돼요\" | 커리어 앵커 | 절대 포기 못 할 핵심 가치관 1순위 고르기\n\n\"회사에 얽매이지 않고 성장하고 싶어요\" | 프로티언 커리어 | 나만의 고유한 역량과 포트폴리오 쌓기",
+     "entities": [
+      {
+       "id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+       "slug": "계획된-우연-이론",
+       "name": "계획된 우연 이론",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+       "slug": "홀랜드의-직업적성-이론",
+       "name": "홀랜드의 직업적성 이론",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+       "slug": "한국고용정보원",
+       "name": "한국고용정보원",
+       "rank": 3,
+       "role": "answer"
+      },
+      {
+       "id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+       "slug": "워크넷",
+       "name": "워크넷",
+       "rank": 4,
+       "role": "answer"
+      },
+      {
+       "id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+       "slug": "커리어-앵커-career-anchor",
+       "name": "커리어 앵커(Career Anchor)",
+       "rank": 5,
+       "role": "answer"
+      },
+      {
+       "id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+       "slug": "프로틀리언-커리어",
+       "name": "프로틀리언 커리어",
+       "rank": 6,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "measured_at": "2026-12-19T15:43:06.749+00:00",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "진로를 고민할 때는 **슈퍼의 전 생애 진로발달 이론**으로 자신의 관심과 경험이 어떻게 이어져 왔는지 살펴보고, **크롬볼츠의 계획된 우연 이론**으로 예상치 못한 기회를 어떻게 활용할지 생각해 볼 수 있어요. **사비카스의 경력구성 이론**은 자신의 경험에 어떤 의미를 부여하고, 변화에 어떻게 적응할지 돌아보는 데 도움이 됩니다. [1, 2, 3]\n\n### 긴즈버그의 진로발달 이론\n\n긴즈버그는 진로 선택을 한 번의 결정이 아니라 **시간에 걸쳐 이루어지는 과정**으로 봤어요. 잠정기에는 흥미, 능력, 가치관을 살펴보고, 현실기에는 진학이나 취업 기회 같은 현실적 여건을 고려합니다. 진로를 좁혀가는 과정에서 **내가 무엇을 중요하게 여기는지**와 **실제로 어떤 기회가 있는지**를 함께 살펴보는 데 유용해요. [4]\n\n#### 슈퍼의 전 생애 진로발달 이론\n\n슈퍼는 진로를 **자신이 누구인지, 무엇을 중요하게 여기는지**를 일과 역할 속에서 드러내는 과정으로 봤어요. 청년기에는 잠정적인 선택을 바탕으로 경험을 쌓고, 이후에는 직업을 바꾸거나 새로운 기술을 익히며 경력을 이어갑니다. 지금의 선택이 평생 이어질 직업을 정하는 것이 아니라, **앞으로의 경험을 바탕으로 수정할 수 있는 선택**이라고 생각하는 데 도움이 돼요. [1]\n\n### 사회인지 진로이론 (SCCT)\n\nSCCT는 **“내가 잘할 수 있다고 믿는 일”**과 **“그 일을 했을 때 어떤 결과를 기대하는지”**가 흥미에 어떤 영향을 주는지 살펴봐요. 예를 들어 어떤 분야에 관심이 생겼다면, 그 분야에서 실제로 해볼 수 있는 작은 과제를 정하고 결과를 살펴보세요. 관심이 생기는 이유와 실제로 해봤을 때의 느낌을 구분하는 데 도움이 됩니다. [5]\n\n### 크롬볼츠의 계획된 우연 이론\n\n이 이론은 **우연한 만남이나 경험을 진로에 도움이 되는 기회로 바꾸는 태도**에 주목해요. 새로운 분야에 관심이 생겼다면 관련 사람을 만나거나 짧은 체험을 해보는 식으로 접점을 넓혀 보세요. 이때 중요한 건 모든 기회를 잡는 것이 아니라, **새로운 경험을 통해 무엇을 배웠는지** 돌아보는 것입니다. [2]\n\n### 사비카스의 경력구성 이론\n\n사비카스는 **“나는 어떤 일을 할 때 어떤 사람인가?”**라는 질문을 던져요. 단순히 좋아하는 일을 찾는 데서 그치지 않고, 과거의 경험을 돌아보며 **자신이 반복해서 선택한 행동과 그 이유**를 찾아봅니다. 예를 들어 “왜 그때 그 일을 맡았고, 그때 어떤 점이 나에게 의미 있었나?”라고 물어보면, 앞으로 어떤 일을 선택할 때 무엇을 중요하게 볼지 정리하는 데 도움이 돼요. [3]\n\n이론을 통해 자신의 성향을 파악했다면, 이를 실제 직업 탐색에 적용해 보는 과정이 필요해요.\n관심 있는 직업군에 대해 구체적인 직무 내용이나 전망을 찾아드릴까요?\n\n[1] [슈퍼(super)의 전 생애 진로발달이론](https://blog.naver.com/self-awareness/224436624211)\n[2] [크롬볼츠(Krumboltz)의 진로선택의 사회학습이론](https://blog.naver.com/iufuture/224445600423)\n[3] [Savickas의 경력구성 이론](https://blog.naver.com/g_rain_/224481697393)\n[4] [긴즈버그(Ginzberg)의 진로발달 이론](https://blog.naver.com/iufuture/224444819598)\n[5] [사회인지 진로이론(SCCT: Social Cognitive Career Theory)](https://blog.naver.com/iufuture/224445610003)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+     "entities": [
+      {
+       "id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+       "slug": "수퍼의-전생애-진로발달-이론",
+       "name": "수퍼의 전생애 진로발달 이론",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+       "slug": "계획된-우연-이론",
+       "name": "계획된 우연 이론",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+       "slug": "사비카스의-진로-구성-이론",
+       "name": "사비카스의 진로 구성 이론",
+       "rank": 3,
+       "role": "answer"
+      },
+      {
+       "id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+       "slug": "긴즈버그의-발달-단계-이론",
+       "name": "긴즈버그의 발달 단계 이론",
+       "rank": 4,
+       "role": "answer"
+      },
+      {
+       "id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+       "slug": "렌트-브라운-해켓의-사회인지-진로이론",
+       "name": "렌트·브라운·해켓의 사회인지 진로이론",
+       "rank": 5,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://blog.naver.com/self-awareness/224436624211",
+       "domain": "blog.naver.com",
+       "title": "슈퍼(super)의 전 생애 진로발달이론",
+       "type": "portal"
+      },
+      {
+       "url": "https://blog.naver.com/iufuture/224445600423",
+       "domain": "blog.naver.com",
+       "title": "크롬볼츠(Krumboltz)의 진로선택의 사회학습이론",
+       "type": "portal"
+      },
+      {
+       "url": "https://blog.naver.com/g_rain_/224481697393",
+       "domain": "blog.naver.com",
+       "title": "Savickas의 경력구성 이론",
+       "type": "portal"
+      },
+      {
+       "url": "https://blog.naver.com/iufuture/224444819598",
+       "domain": "blog.naver.com",
+       "title": "긴즈버그(Ginzberg)의 진로발달 이론",
+       "type": "portal"
+      },
+      {
+       "url": "https://blog.naver.com/iufuture/224445610003",
+       "domain": "blog.naver.com",
+       "title": "사회인지 진로이론(SCCT: Social Cognitive Career Theory)",
+       "type": "portal"
+      }
+     ],
+     "status": "ok"
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "measured_at": "2026-12-19T15:43:09.443+00:00",
+     "week_start": "2026-12-20",
+     "route": "direct",
+     "search_location": null,
+     "response_text": "진로 고민 시 참고할 수 있는 커리어 이론으로는 개인의 성격과 직업 환경의 일치도를 강조하는 홀랜드의 직업적성 이론, 우연한 기회를 계획적으로 활용하는 계획된 우연 이론, 그리고 삶 전체를 바라보는 전생애 커리어 관점 등이 있습니다.\n\n### 주요 커리어 이론 비교[1] [2]\n\n| 이론 | 주요 개념 | 특징 |\n|---|---|---|\n| 홀랜드의 직업적성 이론 | 개인의 성격 유형과 직업 환경의 일치도 강조 | 직업 선택 시 성격적 특성을 고려함 |\n| 계획된 우연 이론 | 우연한 기회를 계획적으로 활용하여 진로 개발 | 성공적인 커리어는 우연한 사건에서 비롯될 수 있음을 제시함 |\n| 전생애 커리어 관점 | 커리어를 삶 전체의 맥락에서 바라봄 | 취업부터 퇴직까지 삶의 흐름 전체를 고려함 |\n\n### 진로 탐색 시 고려할 점\n* 커리어 지혜는 모든 정보를 알 수 없는 상황에서 적절하게 결정하고 살아가는 능력을 의미합니다.[4]\n* 진로 탐색은 정답을 찾는 것이 아니라, 경험을 통해 스스로 만들어가는 과정으로 보는 것이 중요합니다.[9]\n* 진로 로드맵은 미래를 예측하는 계획표가 아닌, 현재의 나를 점검하고 방향을 정리하는 지도와 같습니다.[10]",
+     "entities": [
+      {
+       "id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+       "slug": "홀랜드의-직업적성-이론",
+       "name": "홀랜드의 직업적성 이론",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+       "slug": "계획된-우연-이론",
+       "name": "계획된 우연 이론",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "76e34cef-72f4-4c54-b193-30580c300593",
+       "slug": "전생애-커리어-관점",
+       "name": "전생애 커리어 관점",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [
+      {
+       "url": "https://www.genrank.com/ko-kr/e/%ED%99%80%EB%9E%9C%EB%93%9C%EC%9D%98-%EC%A7%81%EC%97%85%EC%A0%81%EC%84%B1-%EC%9D%B4%EB%A1%A0",
+       "domain": "genrank.com",
+       "title": "홀랜드의 직업적성 이론: GenRank.com 순위 | GenRank.com",
+       "type": "other"
+      },
+      {
+       "url": "https://www.genrank.com/ko-kr/e/%EA%B3%84%ED%9A%8D%EB%90%9C-%EC%9A%B0%EC%97%B0-%EC%9D%B4%EB%A1%A0",
+       "domain": "genrank.com",
+       "title": "계획된 우연 이론: GenRank.com 순위 | GenRank.com",
+       "type": "other"
+      },
+      {
+       "url": "https://blog.naver.com/est_kim/224402563066",
+       "domain": "blog.naver.com",
+       "title": "[심리학 논문] 직업 선택에 정답이 있을까? ‘커리어 지혜’와 일의 의미",
+       "type": "portal"
+      },
+      {
+       "url": "https://blog.naver.com/sensenessential/224238852023",
+       "domain": "blog.naver.com",
+       "title": "[진로고민] 좋아하는 일을 못 찾겠다면, 지금 질문이 잘못된 겁니다",
+       "type": "portal"
+      },
+      {
+       "url": "https://blog.naver.com/growth_step/224309823920",
+       "domain": "blog.naver.com",
+       "title": "진로 로드맵 작성법, 진로상담에서 가장 먼저 하는 일",
+       "type": "portal"
+      }
+     ],
+     "status": "ok"
+    }
+   ],
+   "cells_4w": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20",
+    "cells": [
+     {
+      "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 1.25,
+      "cited": null
+     },
+     {
+      "entity_id": "04931248-7cce-4b14-82cd-1b931472041d",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 4.5,
+      "cited": null
+     },
+     {
+      "entity_id": "162b70cd-2f74-4ef3-ae45-59c72c9bb096",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "233e7675-d2b3-4eb6-a42b-469f89f09e32",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "282a4cbc-1556-40ca-a75d-4fbf0ac92501",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null
+     },
+     {
+      "entity_id": "369ca030-e961-4474-af43-ff9056df51ae",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "37f69f53-7498-4e54-962f-5a684cd8213c",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "4919ac07-c622-4b60-bf1d-06741c388606",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 7.75,
+      "cited": null
+     },
+     {
+      "entity_id": "76e34cef-72f4-4c54-b193-30580c300593",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "790042a1-106a-459b-b2a9-1e08841665c9",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 10,
+      "cited": null
+     },
+     {
+      "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 5.75,
+      "cited": null
+     },
+     {
+      "entity_id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 3,
+      "mean_rank": 6.33,
+      "cited": null
+     },
+     {
+      "entity_id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 13,
+      "cited": null
+     },
+     {
+      "entity_id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 3,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 2,
+      "mean_rank": 7,
+      "cited": null
+     },
+     {
+      "entity_id": "a6a1e378-094a-48b5-a4dd-469c2479cd42",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 2.75,
+      "cited": null
+     },
+     {
+      "entity_id": "af971aab-3ed9-4669-99fb-283722620c9e",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 5,
+      "cited": null
+     },
+     {
+      "entity_id": "c060633b-2bc1-406c-955b-bfced0e2f138",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "cf9fafce-d26f-498b-989d-1f4b46f6b6bb",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 5,
+      "cited": null
+     },
+     {
+      "entity_id": "d2b33e99-ace8-49b3-a5b5-7da7193ff84e",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 8,
+      "cited": null
+     },
+     {
+      "entity_id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 2,
+      "mean_rank": 6.5,
+      "cited": null
+     },
+     {
+      "entity_id": "ee6b6bd7-1a24-4942-a5d7-a6a69eda2ccf",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ef39b2ce-20c0-4bb3-a04b-5a75dca395a6",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f49f7b29-d3ca-426f-8ded-7272fb980dfc",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 4,
+      "mentions": 3,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 1,
+      "cited": null
+     },
+     {
+      "entity_id": "04931248-7cce-4b14-82cd-1b931472041d",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "162b70cd-2f74-4ef3-ae45-59c72c9bb096",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "233e7675-d2b3-4eb6-a42b-469f89f09e32",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "282a4cbc-1556-40ca-a75d-4fbf0ac92501",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 5,
+      "cited": null
+     },
+     {
+      "entity_id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "369ca030-e961-4474-af43-ff9056df51ae",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "37f69f53-7498-4e54-962f-5a684cd8213c",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "4919ac07-c622-4b60-bf1d-06741c388606",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 5,
+      "cited": null
+     },
+     {
+      "entity_id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "76e34cef-72f4-4c54-b193-30580c300593",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "790042a1-106a-459b-b2a9-1e08841665c9",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 3,
+      "mean_rank": 4.33,
+      "cited": null
+     },
+     {
+      "entity_id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 5,
+      "cited": null
+     },
+     {
+      "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 3,
+      "mean_rank": 3.33,
+      "cited": null
+     },
+     {
+      "entity_id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "a6a1e378-094a-48b5-a4dd-469c2479cd42",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 2.5,
+      "cited": null
+     },
+     {
+      "entity_id": "af971aab-3ed9-4669-99fb-283722620c9e",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "c060633b-2bc1-406c-955b-bfced0e2f138",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "cf9fafce-d26f-498b-989d-1f4b46f6b6bb",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "d2b33e99-ace8-49b3-a5b5-7da7193ff84e",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 2,
+      "mean_rank": 2,
+      "cited": null
+     },
+     {
+      "entity_id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ee6b6bd7-1a24-4942-a5d7-a6a69eda2ccf",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ef39b2ce-20c0-4bb3-a04b-5a75dca395a6",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f49f7b29-d3ca-426f-8ded-7272fb980dfc",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 4,
+      "mentions": 2,
+      "mean_rank": 5.5,
+      "cited": null
+     },
+     {
+      "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 1,
+      "cited": null
+     },
+     {
+      "entity_id": "04931248-7cce-4b14-82cd-1b931472041d",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 2.5,
+      "cited": null
+     },
+     {
+      "entity_id": "162b70cd-2f74-4ef3-ae45-59c72c9bb096",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "233e7675-d2b3-4eb6-a42b-469f89f09e32",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "282a4cbc-1556-40ca-a75d-4fbf0ac92501",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "369ca030-e961-4474-af43-ff9056df51ae",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "37f69f53-7498-4e54-962f-5a684cd8213c",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "4919ac07-c622-4b60-bf1d-06741c388606",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "76e34cef-72f4-4c54-b193-30580c300593",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "790042a1-106a-459b-b2a9-1e08841665c9",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 5,
+      "cited": null
+     },
+     {
+      "entity_id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 2,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "a6a1e378-094a-48b5-a4dd-469c2479cd42",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 2.5,
+      "cited": null
+     },
+     {
+      "entity_id": "af971aab-3ed9-4669-99fb-283722620c9e",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "c060633b-2bc1-406c-955b-bfced0e2f138",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "cf9fafce-d26f-498b-989d-1f4b46f6b6bb",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "d2b33e99-ace8-49b3-a5b5-7da7193ff84e",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "ee6b6bd7-1a24-4942-a5d7-a6a69eda2ccf",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ef39b2ce-20c0-4bb3-a04b-5a75dca395a6",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f49f7b29-d3ca-426f-8ded-7272fb980dfc",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+      "model_id": "openai/gpt-6-luna",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null
+     },
+     {
+      "entity_id": "04931248-7cce-4b14-82cd-1b931472041d",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "162b70cd-2f74-4ef3-ae45-59c72c9bb096",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null
+     },
+     {
+      "entity_id": "233e7675-d2b3-4eb6-a42b-469f89f09e32",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "282a4cbc-1556-40ca-a75d-4fbf0ac92501",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "369ca030-e961-4474-af43-ff9056df51ae",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "37f69f53-7498-4e54-962f-5a684cd8213c",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "4919ac07-c622-4b60-bf1d-06741c388606",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "76e34cef-72f4-4c54-b193-30580c300593",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "790042a1-106a-459b-b2a9-1e08841665c9",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "a6a1e378-094a-48b5-a4dd-469c2479cd42",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null
+     },
+     {
+      "entity_id": "af971aab-3ed9-4669-99fb-283722620c9e",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "c060633b-2bc1-406c-955b-bfced0e2f138",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "cf9fafce-d26f-498b-989d-1f4b46f6b6bb",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "d2b33e99-ace8-49b3-a5b5-7da7193ff84e",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ee6b6bd7-1a24-4942-a5d7-a6a69eda2ccf",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ef39b2ce-20c0-4bb3-a04b-5a75dca395a6",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f49f7b29-d3ca-426f-8ded-7272fb980dfc",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+      "model_id": "serpapi/bing-copilot",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null
+     },
+     {
+      "entity_id": "04931248-7cce-4b14-82cd-1b931472041d",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "162b70cd-2f74-4ef3-ae45-59c72c9bb096",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "233e7675-d2b3-4eb6-a42b-469f89f09e32",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "282a4cbc-1556-40ca-a75d-4fbf0ac92501",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "369ca030-e961-4474-af43-ff9056df51ae",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "37f69f53-7498-4e54-962f-5a684cd8213c",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "4919ac07-c622-4b60-bf1d-06741c388606",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "76e34cef-72f4-4c54-b193-30580c300593",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "790042a1-106a-459b-b2a9-1e08841665c9",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 5,
+      "cited": null
+     },
+     {
+      "entity_id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null
+     },
+     {
+      "entity_id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "a6a1e378-094a-48b5-a4dd-469c2479cd42",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null
+     },
+     {
+      "entity_id": "af971aab-3ed9-4669-99fb-283722620c9e",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "c060633b-2bc1-406c-955b-bfced0e2f138",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "cf9fafce-d26f-498b-989d-1f4b46f6b6bb",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "d2b33e99-ace8-49b3-a5b5-7da7193ff84e",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ee6b6bd7-1a24-4942-a5d7-a6a69eda2ccf",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ef39b2ce-20c0-4bb3-a04b-5a75dca395a6",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f49f7b29-d3ca-426f-8ded-7272fb980dfc",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+      "model_id": "serpapi/google-ai-mode",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 2,
+      "cited": null
+     },
+     {
+      "entity_id": "04931248-7cce-4b14-82cd-1b931472041d",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 5,
+      "cited": null
+     },
+     {
+      "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "162b70cd-2f74-4ef3-ae45-59c72c9bb096",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "233e7675-d2b3-4eb6-a42b-469f89f09e32",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "282a4cbc-1556-40ca-a75d-4fbf0ac92501",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "369ca030-e961-4474-af43-ff9056df51ae",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null
+     },
+     {
+      "entity_id": "37f69f53-7498-4e54-962f-5a684cd8213c",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "4919ac07-c622-4b60-bf1d-06741c388606",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "76e34cef-72f4-4c54-b193-30580c300593",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "790042a1-106a-459b-b2a9-1e08841665c9",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 2,
+      "mean_rank": 4.5,
+      "cited": null
+     },
+     {
+      "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 1.5,
+      "cited": null
+     },
+     {
+      "entity_id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null
+     },
+     {
+      "entity_id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 3,
+      "mean_rank": 3.67,
+      "cited": null
+     },
+     {
+      "entity_id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 3,
+      "mean_rank": 4.33,
+      "cited": null
+     },
+     {
+      "entity_id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "a6a1e378-094a-48b5-a4dd-469c2479cd42",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null
+     },
+     {
+      "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "af971aab-3ed9-4669-99fb-283722620c9e",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "c060633b-2bc1-406c-955b-bfced0e2f138",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null
+     },
+     {
+      "entity_id": "cf9fafce-d26f-498b-989d-1f4b46f6b6bb",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "d2b33e99-ace8-49b3-a5b5-7da7193ff84e",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ee6b6bd7-1a24-4942-a5d7-a6a69eda2ccf",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ef39b2ce-20c0-4bb3-a04b-5a75dca395a6",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null
+     },
+     {
+      "entity_id": "f49f7b29-d3ca-426f-8ded-7272fb980dfc",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null
+     },
+     {
+      "entity_id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "04931248-7cce-4b14-82cd-1b931472041d",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 2.25,
+      "cited": null
+     },
+     {
+      "entity_id": "162b70cd-2f74-4ef3-ae45-59c72c9bb096",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 6,
+      "cited": null
+     },
+     {
+      "entity_id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "233e7675-d2b3-4eb6-a42b-469f89f09e32",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "282a4cbc-1556-40ca-a75d-4fbf0ac92501",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null
+     },
+     {
+      "entity_id": "369ca030-e961-4474-af43-ff9056df51ae",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "37f69f53-7498-4e54-962f-5a684cd8213c",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "4919ac07-c622-4b60-bf1d-06741c388606",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "76e34cef-72f4-4c54-b193-30580c300593",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "790042a1-106a-459b-b2a9-1e08841665c9",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 3.5,
+      "cited": null
+     },
+     {
+      "entity_id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 3.25,
+      "cited": null
+     },
+     {
+      "entity_id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "a6a1e378-094a-48b5-a4dd-469c2479cd42",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 1.5,
+      "cited": null
+     },
+     {
+      "entity_id": "af971aab-3ed9-4669-99fb-283722620c9e",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "c060633b-2bc1-406c-955b-bfced0e2f138",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "cf9fafce-d26f-498b-989d-1f4b46f6b6bb",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "d2b33e99-ace8-49b3-a5b5-7da7193ff84e",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ee6b6bd7-1a24-4942-a5d7-a6a69eda2ccf",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ef39b2ce-20c0-4bb3-a04b-5a75dca395a6",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f49f7b29-d3ca-426f-8ded-7272fb980dfc",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null
+     },
+     {
+      "entity_id": "04931248-7cce-4b14-82cd-1b931472041d",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null
+     },
+     {
+      "entity_id": "162b70cd-2f74-4ef3-ae45-59c72c9bb096",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "233e7675-d2b3-4eb6-a42b-469f89f09e32",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "282a4cbc-1556-40ca-a75d-4fbf0ac92501",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "369ca030-e961-4474-af43-ff9056df51ae",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "37f69f53-7498-4e54-962f-5a684cd8213c",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "4919ac07-c622-4b60-bf1d-06741c388606",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "76e34cef-72f4-4c54-b193-30580c300593",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 3,
+      "mean_rank": 2.67,
+      "cited": null
+     },
+     {
+      "entity_id": "790042a1-106a-459b-b2a9-1e08841665c9",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 3,
+      "mean_rank": 2.67,
+      "cited": null
+     },
+     {
+      "entity_id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 4,
+      "mean_rank": 3.5,
+      "cited": null
+     },
+     {
+      "entity_id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "a6a1e378-094a-48b5-a4dd-469c2479cd42",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 2,
+      "mean_rank": 3,
+      "cited": null
+     },
+     {
+      "entity_id": "af971aab-3ed9-4669-99fb-283722620c9e",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "c060633b-2bc1-406c-955b-bfced0e2f138",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "cf9fafce-d26f-498b-989d-1f4b46f6b6bb",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "d2b33e99-ace8-49b3-a5b5-7da7193ff84e",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "ee6b6bd7-1a24-4942-a5d7-a6a69eda2ccf",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 1,
+      "mean_rank": 5,
+      "cited": null
+     },
+     {
+      "entity_id": "ef39b2ce-20c0-4bb3-a04b-5a75dca395a6",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f49f7b29-d3ca-426f-8ded-7272fb980dfc",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null
+     },
+     {
+      "entity_id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 4,
+      "mentions": 2,
+      "mean_rank": 1,
+      "cited": null
+     }
+    ]
+   },
+   "entities": [
+    {
+     "id": "0263c0a0-01ad-4504-b95c-329378186fc9",
+     "slug": "홀랜드의-직업적성-이론",
+     "name": "홀랜드의 직업적성 이론"
+    },
+    {
+     "id": "12de7b96-0ec8-4740-a101-b295f6e3e0bc",
+     "slug": "렌트-브라운-해켓의-사회인지-진로이론",
+     "name": "렌트·브라운·해켓의 사회인지 진로이론"
+    },
+    {
+     "id": "1d115177-59a8-4b50-8d19-94338dea3f68",
+     "slug": "크럼볼츠의-사회학습-이론",
+     "name": "크럼볼츠의 사회학습 이론"
+    },
+    {
+     "id": "351b8114-45b9-4f60-bc07-e13bea463d69",
+     "slug": "긴즈버그의-발달-단계-이론",
+     "name": "긴즈버그의 발달 단계 이론"
+    },
+    {
+     "id": "641e6618-785f-4d60-9bef-8761e8a78f47",
+     "slug": "사비츠키의-진로구성-이론",
+     "name": "사비츠키의 진로구성 이론"
+    },
+    {
+     "id": "6b45386f-333e-4f7a-b5f8-e6898d3b7af5",
+     "slug": "고트프레드슨의-제한과-타협-이론",
+     "name": "고트프레드슨의 제한과 타협 이론"
+    },
+    {
+     "id": "76e34cef-72f4-4c54-b193-30580c300593",
+     "slug": "전생애-커리어-관점",
+     "name": "전생애 커리어 관점"
+    },
+    {
+     "id": "790042a1-106a-459b-b2a9-1e08841665c9",
+     "slug": "혼란-이론-chaos-theory-of-careers-pryor-bright",
+     "name": "혼란 이론 (Chaos Theory of Careers, Pryor·Bright)"
+    },
+    {
+     "id": "7d5a45af-c341-4e5f-a4b2-b908c458ad5a",
+     "slug": "사비카스의-진로-구성-이론",
+     "name": "사비카스의 진로 구성 이론"
+    },
+    {
+     "id": "8475598a-87dc-4d2e-bbcb-422436c78cf6",
+     "slug": "크럼볼츠의-계획된-우연-학습-관점",
+     "name": "크럼볼츠의 계획된 우연·학습 관점"
+    },
+    {
+     "id": "8785a903-00fc-4a91-ac0f-c3b67d57100b",
+     "slug": "프로틀리언-커리어",
+     "name": "프로틀리언 커리어"
+    },
+    {
+     "id": "8be29d9b-64ec-44b8-a098-e409c4040a4e",
+     "slug": "계획된-우연-이론",
+     "name": "계획된 우연 이론"
+    },
+    {
+     "id": "8edda448-c8e7-4521-ae38-a668d13ff037",
+     "slug": "한국고용정보원",
+     "name": "한국고용정보원"
+    },
+    {
+     "id": "8f05df70-e344-49c6-a48c-7196f1c6f34b",
+     "slug": "워크넷",
+     "name": "워크넷"
+    },
+    {
+     "id": "957585dc-3d3a-49e1-826d-121cb19a2f8f",
+     "slug": "커리어-앵커-career-anchor",
+     "name": "커리어 앵커(Career Anchor)"
+    },
+    {
+     "id": "9ff0c9f0-11ea-4f04-967e-33fcb2dd360c",
+     "slug": "커리어넷",
+     "name": "커리어넷"
+    },
+    {
+     "id": "aeca7fab-31c1-42e4-b15b-221fd618253d",
+     "slug": "수퍼의-전생애-진로발달-이론",
+     "name": "수퍼의 전생애 진로발달 이론"
+    },
+    {
+     "id": "af971aab-3ed9-4669-99fb-283722620c9e",
+     "slug": "크럼볼츠의-우연학습-이론-happenstance-learning-theory",
+     "name": "크럼볼츠의 우연학습 이론 (Happenstance Learning Theory)"
+    },
+    {
+     "id": "e4da57d8-00c9-41e4-b52c-3eacb7071e05",
+     "slug": "워크넷-worknet",
+     "name": "워크넷 (WorkNet)"
+    },
+    {
+     "id": "f9b86cec-4557-46e1-b939-9e9735315bc8",
+     "slug": "파슨스의-특성-요인-이론",
+     "name": "파슨스의 특성-요인 이론"
+    },
+    {
+     "id": "04931248-7cce-4b14-82cd-1b931472041d",
+     "slug": "겔라트의-의사결정이론",
+     "name": "겔라트의 의사결정이론"
+    },
+    {
+     "id": "162b70cd-2f74-4ef3-ae45-59c72c9bb096",
+     "slug": "진로적응력",
+     "name": "진로적응력"
+    },
+    {
+     "id": "233e7675-d2b3-4eb6-a42b-469f89f09e32",
+     "slug": "긴즈버그의-진로발달-3단계",
+     "name": "긴즈버그의 진로발달 3단계"
+    },
+    {
+     "id": "282a4cbc-1556-40ca-a75d-4fbf0ac92501",
+     "slug": "무경계-경력-이론",
+     "name": "무경계 경력 이론"
+    },
+    {
+     "id": "369ca030-e961-4474-af43-ff9056df51ae",
+     "slug": "프로틴-커리어-이론",
+     "name": "프로틴 커리어 이론"
+    },
+    {
+     "id": "37f69f53-7498-4e54-962f-5a684cd8213c",
+     "slug": "에드거-샤인",
+     "name": "에드거 샤인"
+    },
+    {
+     "id": "4919ac07-c622-4b60-bf1d-06741c388606",
+     "slug": "직업-적응-이론",
+     "name": "직업 적응 이론"
+    },
+    {
+     "id": "a6a1e378-094a-48b5-a4dd-469c2479cd42",
+     "slug": "직업선호도검사",
+     "name": "직업선호도검사"
+    },
+    {
+     "id": "c060633b-2bc1-406c-955b-bfced0e2f138",
+     "slug": "더글러스-홀",
+     "name": "더글러스 홀"
+    },
+    {
+     "id": "cf9fafce-d26f-498b-989d-1f4b46f6b6bb",
+     "slug": "샤인-edgar-schein-의-커리어-앵커-이론",
+     "name": "샤인(Edgar Schein)의 커리어 앵커 이론"
+    },
+    {
+     "id": "d2b33e99-ace8-49b3-a5b5-7da7193ff84e",
+     "slug": "인지-정보-처리-이론",
+     "name": "인지 정보 처리 이론"
+    },
+    {
+     "id": "e7332c7f-a1b0-4bcc-8011-c3d56ce9211e",
+     "slug": "크럼볼츠의-우연학습-이론",
+     "name": "크럼볼츠의 우연학습 이론"
+    },
+    {
+     "id": "ee6b6bd7-1a24-4942-a5d7-a6a69eda2ccf",
+     "slug": "커리어-지혜",
+     "name": "커리어 지혜"
+    },
+    {
+     "id": "ef39b2ce-20c0-4bb3-a04b-5a75dca395a6",
+     "slug": "존-크롬볼츠",
+     "name": "존 크롬볼츠"
+    },
+    {
+     "id": "f49f7b29-d3ca-426f-8ded-7272fb980dfc",
+     "slug": "홀랜드",
+     "name": "홀랜드"
+    }
+   ]
+  }
+ ]
+}
