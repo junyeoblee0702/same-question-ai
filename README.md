@@ -75,7 +75,7 @@ python scripts/fetch.py --questions concepts-science   # 그 카테고리의 질
 
 ```bash
 python -m unittest discover tests   # 받기 스크립트 (한도 대기, 하루 한도, 실패한 주제 처리, 색인)
-node --test tests/app.test.js       # 화면 계산 (답안지 순서, 공동 순위, 방법론 판, HTML 막기, 조사)
+node --test tests/app.test.js       # 화면 계산 (답안지 순서, 공동 순위, 방법론 판, HTML 막기, 이름 칠하기)
 ```
 
 ## 수업 주제 바꾸기

@@ -58,6 +58,8 @@ test("답 원문의 HTML은 글자로 바꾸고 고른 이름만 칠한다", () 
   assert.strictEqual((c.match(/<mark>/g) || []).length, 2);
   assert.ok(c.includes("<b><mark>C</mark></b>"));
   assert.ok(!app.answerHTML("**굵게** 글", "b").includes("<<mark>"));
+  // 글자로 바뀌는 '가 든 이름도 칠한다
+  assert.ok(app.answerHTML("1. **Jarrod's Tech** 채널", "Jarrod's Tech").includes("<b><mark>Jarrod&#39;s Tech</mark></b>"));
 });
 
 test("답 속 마크다운 표는 표로 그리고, 발췌에서는 뺀다", () => {
@@ -75,19 +77,13 @@ test("발췌는 출처 번호를 지우고 문장 끝에서 자른다", () => {
   assert.ok(e.endsWith("씁니다."));
 });
 
-test("조사와 측정 주 표기", () => {
-  assert.strictEqual(app.josa("진화론", "을", "를"), "을");
-  assert.strictEqual(app.josa("지동설", "을", "를"), "을");
-  assert.strictEqual(app.josa("세균 이론", "을", "를"), "을");
-  assert.strictEqual(app.josa("파이썬", "을", "를"), "을");
-  assert.strictEqual(app.josa("스페인어", "을", "를"), "를");
-  assert.strictEqual(app.josa("Python", "을", "를"), "을");
-  assert.strictEqual(app.josa("SQLD", "을", "를"), "를");
-  assert.strictEqual(app.josa("C++", "을", "를"), "를");
-  assert.strictEqual(app.josa("C#", "을", "를"), "을");
-  assert.strictEqual(app.josa("ITSub잇섭 (유튜브 채널)", "을", "를"), "을");
+test("측정 주 표기와 계산 방법이 바뀐 4주 알림", () => {
   assert.strictEqual(app.fmtWeek("2026-12-20"), "2026년 12월 20일~26일");
   assert.strictEqual(app.fmtWeek("2026-12-27"), "2026년 12월 27일~1월 2일");
+  const history = { weeks: [{ week_start: "2026-11-29", methodology_version: "4.3" }, { week_start: "2026-12-06", methodology_version: "7.0" }] };
+  assert.strictEqual(app.mixedMethod({ cells_4w: { from_week: "2026-11-29" } }, { history }), true);
+  assert.strictEqual(app.mixedMethod({ cells_4w: { from_week: "2026-12-06" } }, { history }), false);
+  assert.strictEqual(app.mixedMethod({}, {}), false);
 });
 
 test("가리기 이름은 질문마다 섞이고, 같은 질문은 늘 같은 짝", () => {
