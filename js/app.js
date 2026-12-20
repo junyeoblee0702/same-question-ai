@@ -21,7 +21,8 @@ const cache = new Map();
 
 function getJSON(path) {
   if (!cache.has(path)) {
-    cache.set(path, fetch(path).then((r) => {
+    // 15초 안에 오지 않으면 오류 안내로 넘어간다
+    cache.set(path, fetch(path, { signal: AbortSignal.timeout(15000) }).then((r) => {
       if (!r.ok) throw new Error(`${r.status} ${path}`);
       return r.json();
     }).catch((e) => { cache.delete(path); throw e; }));
@@ -38,7 +39,7 @@ function surfaceName(model) {
 
 // 받침이 있으면 앞 조사, 없으면 뒤 조사. 영문과 숫자는 끝 글자를 읽는 소리로 가린다(SQLD는 "디", Python은 "썬").
 function josa(word, withFinal, without) {
-  const last = word.trim().slice(-1);
+  const last = word.replace(/\s*\([^)]*\)\s*$/, "").trim().slice(-1); // "ITSub잇섭 (유튜브 채널)"은 괄호 앞 글자로
   const code = last.charCodeAt(0) - 0xac00;
   if (code >= 0 && code <= 11171) return code % 28 ? withFinal : without;
   if (/[a-z0-9]/i.test(last)) return /[lmnr013678]/i.test(last) ? withFinal : without;
@@ -54,8 +55,10 @@ function fmtWeek(start) {
   return `${a.getUTCFullYear()}년 ${a.getUTCMonth() + 1}월 ${a.getUTCDate()}일~${end}`;
 }
 
-function sourceLine(week) {
-  return `출처: <a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a>, ${esc(fmtWeek(week))} 주 측정.
+function sourceLine(weeks) {
+  const ws = [].concat(weeks).sort();
+  const label = ws[0] === ws[ws.length - 1] ? `${fmtWeek(ws[0])} 주` : `${fmtWeek(ws[0])} 주부터 ${fmtWeek(ws[ws.length - 1])} 주까지`;
+  return `출처: <a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a>, ${esc(label)} 측정.
     순서와 횟수는 AI 답에 이름이 나온 차례와 횟수일 뿐, 좋고 나쁨을 뜻하지 않습니다.`;
 }
 
@@ -81,8 +84,16 @@ function shape(q) {
     b.ranks.size - a.ranks.size || avg(a.ranks) - avg(b.ranks));
   return { q, sheets, entities, answered: sheets.filter((s) => s.ok).length };
 }
-// 같은 순위에 이름이 여럿 올 수 있어(공동 순위) 그 순위의 이름을 모두 적는다.
-const atRank = (sheet, n) => sheet.entities.filter((e) => e.rank === n).map((e) => e.name).join(", ");
+// 답에 나온 차례대로 묶는다. 공동 순위는 한 묶음이고, API 순위가 1, 1, 2, 5처럼 건너뛰어도 빈 묶음이 없다.
+function rankGroups(sheet) {
+  const groups = [];
+  for (const e of sheet.entities) {
+    if (groups.length && groups[groups.length - 1][0].rank === e.rank) groups[groups.length - 1].push(e);
+    else groups.push([e]);
+  }
+  return groups;
+}
+const groupNames = (g) => (g ?? []).map((e) => e.name).join(", ");
 const avg = (ranks) => [...ranks.values()].reduce((x, y) => x + y, 0) / ranks.size;
 
 // 이 질문의 답들이 든 출처를 도메인별로 묶는다.
@@ -130,8 +141,10 @@ function answerHTML(md, mark) {
   let h = esc(String(md ?? "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1"));
   h = h.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/^#{1,6}\s*(.+)$/gm, "<b>$1</b>").replace(/^[*-]\s+/gm, "• ");
   if (mark) {
-    const re = new RegExp(esc(mark).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g");
-    h = h.replace(re, (m) => `<mark>${m}</mark>`);
+    const pat = esc(mark).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const re = new RegExp(/^[\w ]+$/.test(mark) ? `\\b${pat}\\b` : pat, "g"); // "C"가 "CSS" 안에서 칠해지지 않게
+    // 태그와 &amp; 같은 글자 표기 안은 건드리지 않는다
+    h = h.split(/(<[^>]+>|&[#\w]+;)/).map((part, i) => (i % 2 ? part : part.replace(re, (m) => `<mark>${m}</mark>`))).join("");
   }
   // 줄마다 문단으로, 마크다운 표(| 칸 | 칸 |)는 표로 그린다
   const out = [];
@@ -154,33 +167,48 @@ function answerHTML(md, mark) {
 
 // ---- 화면 ----
 
+// 활동지의 탐구 질문. 첫 화면 미리보기와 활동지 제목이 같은 글을 쓴다.
+const ASKS = ["AI마다 1위가 왜 다를까", "두 답은 무엇을 기준으로 골랐을까", "같은 이름이 매주 나왔을까", "답의 근거는 누가 쓴 글일까", "많이 나온 것이 좋은 것일까"];
+
+// 주소: #/q/<측정 주>/<주제>/<질문>/<고른 이름>. 주를 주소에 넣어, 다음 주에 데이터가 바뀌어도 교사가 나눠 준 링크는 같은 자료를 연다.
 function route() {
-  const [kind, topic, slug, entity] = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
-  if ((kind === "q" || kind === "sheet") && topic && slug) return { kind, topic, slug, entity };
+  const [kind, week, topic, slug, entity, blind] = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  if ((kind === "q" || kind === "sheet") && /^\d{4}-\d{2}-\d{2}$/.test(week) && topic && slug) return { kind, week, topic, slug, entity, blind };
   return { kind: "home" };
 }
-const link = (kind, topic, slug, entity) =>
-  `#/${kind}/${encodeURIComponent(topic)}/${encodeURIComponent(slug)}${entity ? "/" + encodeURIComponent(entity) : ""}`;
+const link = (kind, week, topic, slug, entity, blind) =>
+  `#/${kind}/${week}/${encodeURIComponent(topic)}/${encodeURIComponent(slug)}${entity ? "/" + encodeURIComponent(entity) : ""}${entity && blind ? "/blind" : ""}`;
+const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : null);
 
+let renderSeq = 0;
 async function render() {
-  const r = route();
-  document.body.dataset.view = r.kind;
+  const my = ++renderSeq; // 불러오는 사이 다른 화면으로 가면 늦게 온 결과로 덮어쓰지 않는다
+  let r = { kind: "home" };
   try {
+    r = route();
+    document.body.dataset.view = r.kind;
     const index = await getJSON("data/latest.json");
+    if (my !== renderSeq) return;
+    if (!index.topics?.length) return fail("아직 받은 자료가 없습니다. 잠시 뒤 다시 열어 주세요.", false);
     if (r.kind === "home") return renderHome(index);
     const topic = index.topics.find((t) => t.id === r.topic);
     if (!topic) return fail("이 주제는 아직 자료가 없습니다.", true);
-    const data = await getJSON(`data/${topic.file}`);
+    // 주제와 주는 색인에 있는 값만 받는다(주소로 아무 파일이나 열지 않게)
+    if (!topic.weeks.includes(r.week)) return fail(`${fmtWeek(r.week)} 주 자료는 없습니다. 첫 화면에서 최근 주를 골라 주세요.`, true);
+    const data = await getJSON(`data/weeks/${r.week}/${topic.id}.json`);
+    if (my !== renderSeq) return;
     const q = data.questions.find((x) => x.question.slug === r.slug);
     if (!q) return fail("이 질문의 결과를 찾지 못했습니다. 질문이 바뀌었을 수 있습니다.", true);
     const s = shape(q);
     if (!s.answered) return fail(`${fmtWeek(q.week_start)} 주에는 이 질문에 AI 답이 없었습니다.`, true);
     const picked = s.entities.find((e) => e.slug === r.entity) ?? s.entities[0];
-    if (r.kind === "sheet") return renderSheet(topic, data, s, picked);
-    renderCompare(topic, data, s, picked);
+    const ctx = { topic, week: r.week, data, s, picked };
+    if (r.kind === "sheet") return renderSheet({ ...ctx, blind: r.blind === "blind" });
+    renderCompare(ctx);
   } catch (e) {
     console.error(e);
-    fail("자료를 불러오지 못했습니다. 인터넷 연결을 확인하고 새로고침해 주세요.", false);
+    fail(e.name === "TimeoutError" ? "자료가 늦게 와서 멈췄습니다. 잠시 뒤 새로고침해 주세요."
+      : e instanceof URIError ? "주소가 잘못되었습니다." : "자료를 불러오지 못했습니다. 인터넷 연결을 확인하고 새로고침해 주세요.", r.kind !== "home");
   }
 }
 
@@ -193,37 +221,46 @@ function topBar(topic) {
 }
 
 async function renderHome(index) {
-  const week = index.topics.map((t) => t.week_start).sort().pop();
   const first = index.topics[0];
   main.innerHTML = `<div class="wrap">
     ${topBar()}
-    <h1>같은 질문에<br>AI 6곳은 다르게 답해요</h1>
-    <p class="lead">GenRank.com이 매주 ChatGPT, Claude, Gemini, 구글 AI 개요, 네이버 AI 브리핑, 네이버 AI탭에 똑같이 묻고 공개한 답을 수업 자료로 씁니다.
-      질문을 고르면 여섯 답을 나란히 보고, 학생 활동지로 인쇄할 수 있습니다.</p>
-    <section class="teaser" aria-labelledby="teaser-h"><h2 id="teaser-h">이번 주 예시</h2><div id="teaser"><p class="state">불러오는 중</p></div></section>
+    <h1>AI 6곳의 서로 다른 답으로<br>수업 활동지를 만들어요</h1>
+    <p class="lead">같은 질문을 ChatGPT, Claude, Gemini, 구글 AI 개요, 네이버 AI 브리핑, 네이버 AI탭에 물으면 답이 다릅니다.
+      GenRank.com이 매주 똑같이 묻고 공개한 답으로, 학생이 왜 다른지와 그 근거가 어디서 왔는지 따져 보는 활동지를 만듭니다.</p>
+    <section class="teaser" aria-labelledby="teaser-h"><h2 id="teaser-h">활동지 미리보기</h2><div id="teaser"><p class="state">불러오는 중</p></div></section>
     <section aria-labelledby="pick-h"><h2 id="pick-h">수업 주제로 질문 고르기</h2>
       ${index.topics.map((t) => `<div class="topic"><h3>${esc(t.title)} <small>${esc(t.subject)}</small></h3>
-        <ul class="qs">${t.questions.map((q) => `<li><a href="${link("q", t.id, q.slug)}">${esc(q.text)}</a></li>`).join("")}</ul></div>`).join("")}
+        <ul class="qs">${t.questions.map((q) => `<li><a href="${link("q", t.week_start, t.id, q.slug)}">${esc(q.text)}</a></li>`).join("")}</ul></div>`).join("")}
     </section>
     <section class="howto" aria-labelledby="how-h"><h2 id="how-h">수업에서 쓰는 순서</h2>
       <ol><li>학생에게 질문만 먼저 보여 주고, 어떤 답이 나올지 적게 합니다.</li>
       <li>비교 화면에서 AI마다 꼽은 순서와 답 원문, 근거로 든 출처를 함께 봅니다.</li>
-      <li>활동지를 인쇄해 "왜 다를까", "많이 나온 것이 좋은 것일까"를 모둠별로 따져 봅니다.</li></ol>
+      <li>활동지를 인쇄해 모둠별로 탐구 질문 다섯 개를 따져 봅니다. 활동지 주소에는 측정 주가 들어 있어 다음 주에 열어도 같은 자료가 나옵니다.</li></ol>
     </section>
-    <footer class="src">${sourceLine(week)}</footer>
+    <footer class="src">${sourceLine(index.topics.map((t) => t.week_start))}</footer>
   </div>`;
   try {
-    const data = await getJSON(`data/${first.file}`);
+    const data = await getJSON(`data/weeks/${first.week_start}/${first.id}.json`);
+    const box = document.getElementById("teaser");
+    if (!box) return; // 그사이 다른 화면으로 옮겨 감
     const s = shape(data.questions[0]);
-    document.getElementById("teaser").innerHTML = `<p class="tq">“${esc(s.q.question.text)}”</p>
-      <ul class="firsts">${s.sheets.map((x) => `<li><span>${esc(x.name)}</span><b>${x.ok ? esc(atRank(x, 1)) : "답 없음"}</b></li>`).join("")}</ul>
-      <a class="btn" href="${link("q", first.id, s.q.question.slug)}">이 질문 비교하기</a>`;
+    const slug = s.q.question.slug;
+    box.innerHTML = `<div class="mini" aria-label="활동지 첫 부분">
+        <p class="tq">“${esc(s.q.question.text)}”</p>
+        <p class="meta">${esc(fmtWeek(s.q.week_start))} 주에 AI ${s.sheets.length}곳에 똑같이 물은 결과</p>
+        <table><thead><tr><th scope="col">AI</th><th scope="col">1위로 꼽은 것</th></tr></thead>
+        <tbody>${s.sheets.map((x) => `<tr><th scope="row">${esc(x.name)}</th><td>${x.ok ? esc(groupNames(rankGroups(x)[0])) : "답 없음"}</td></tr>`).join("")}</tbody></table>
+        <ol class="asks">${ASKS.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>
+      </div>
+      <a class="btn" href="${link("sheet", first.week_start, first.id, slug)}">이 질문으로 활동지 만들기</a>
+      <a class="sub" href="${link("q", first.week_start, first.id, slug)}">AI 답 먼저 비교하기</a>`;
   } catch {
-    document.getElementById("teaser").innerHTML = '<p class="state">예시를 불러오지 못했습니다. 아래에서 질문을 골라 주세요.</p>';
+    const box = document.getElementById("teaser");
+    if (box) box.innerHTML = '<p class="state">미리보기를 불러오지 못했습니다. 아래에서 질문을 골라 주세요.</p>';
   }
 }
 
-function renderCompare(topic, data, s, picked) {
+function renderCompare({ topic, week, data, s, picked }) {
   const q = s.q;
   const count = picked.ranks.size;
   const cells = (q.cells_4w?.cells ?? []).filter((c) => c.entity_id === picked.id);
@@ -237,17 +274,20 @@ function renderCompare(topic, data, s, picked) {
     const miss = x.ok && !picked.ranks.has(x.model.model_id);
     return `<div class="sheet${miss ? " miss" : ""}"><h3>${esc(x.name)}${miss ? ` <em>${esc(picked.name)} 없음</em>` : ""}</h3>
       ${x.ok ? `<ol>${mine.map(row).join("")}${extra ? `<li class="gap" aria-hidden="true">⋯</li>${row(extra)}` : ""}</ol>`
-        : `<p class="none">이번 주에는 답이 없었습니다.</p>`}</div>`;
+        : `<p class="none">이 주에는 답이 없었습니다.</p>`}</div>`;
   };
   main.innerHTML = `<div class="wrap">
     ${topBar(topic)}
     <h1 class="qtitle">${esc(q.question.text)}</h1>
     <p class="meta">AI ${s.sheets.length}곳의 답안지, ${esc(fmtWeek(q.week_start))} 주 측정</p>
+    ${topic.weeks.length > 1 ? `<p class="weeks">다른 주 보기 ${topic.weeks.map((w) => w === week ? `<b>${Number(w.slice(5, 7))}/${Number(w.slice(8))}</b>`
+      : `<a href="${link("q", w, topic.id, q.question.slug, picked.slug)}">${Number(w.slice(5, 7))}/${Number(w.slice(8))}</a>`).join(" ")}</p>` : ""}
     <p class="hint">이름을 누르면 다른 AI에서 몇 번째인지 칠해집니다. 지금 <b>${esc(picked.name)}</b></p>
     <div class="grid" id="grid">${s.sheets.map(sheet).join("")}</div>
 
     <section aria-labelledby="w4-h"><h2 id="w4-h">4주 동안 ${esc(picked.name)}${josa(picked.name, "을", "를")} 몇 번 꼽았나</h2>
-      <p class="note">같은 질문을 매주 다시 물어도 답이 바뀝니다. ${esc(fmtWeek(q.cells_4w?.from_week ?? q.week_start)).split("~")[0]}부터 4주 동안 물은 횟수 중 이 이름이 나온 횟수입니다.</p>
+      <p class="note">같은 질문을 매주 다시 물어도 답이 바뀝니다. ${esc(fmtWeek(q.cells_4w?.from_week ?? q.week_start).split("~")[0])}부터 4주 동안 물은 횟수 중 이 이름이 나온 횟수입니다.${
+        weeks.length && q.cells_4w?.from_week < weeks[0] ? " 이 4주에는 GenRank.com 계산 방법이 크게 바뀐 주가 섞여 있습니다." : ""}</p>
       <ul class="bars">${s.sheets.map((x) => {
         const c = cells.find((y) => y.model_id === x.model.model_id);
         const t = c?.trials ?? 0, m = c?.mentions ?? 0;
@@ -256,7 +296,7 @@ function renderCompare(topic, data, s, picked) {
     </section>
 
     <section aria-labelledby="ans-h"><h2 id="ans-h">답 원문</h2>
-      ${s.sheets.map((x) => x.ok ? `<details><summary>${esc(x.name)} <small>${esc(x.model.name)}</small></summary>
+      ${s.sheets.map((x) => x.ok ? `<details data-m="${esc(x.model.model_id)}"><summary>${esc(x.name)} <small>${esc(x.model.name)}</small></summary>
         <div class="answer">${answerHTML(x.response.response_text, picked.name)}</div></details>` : "").join("")}
     </section>
 
@@ -265,7 +305,7 @@ function renderCompare(topic, data, s, picked) {
         const n = new Set((x.response?.citations ?? []).map((c) => c.domain)).size;
         return `<li><span>${esc(x.name)}</span><b>${!x.ok ? "답 없음" : n ? `출처 ${n}곳` : "출처를 달지 않음"}</b></li>`;
       }).join("")}</ul>
-      ${src.length ? `<ul class="domains">${src.slice(0, 8).map((d) => `<li><a href="${esc(d.url)}" rel="noopener nofollow">${esc(d.domain)}</a>
+      ${src.length ? `<ul class="domains">${src.slice(0, 8).map((d) => `<li>${safeUrl(d.url) ? `<a href="${esc(d.url)}" rel="noopener nofollow">${esc(d.domain)}</a>` : esc(d.domain)}
         <small>${esc(SOURCE_TYPES[d.type] ?? "분류 전")}, ${esc([...d.by].join(", "))}</small></li>`).join("")}</ul>` : ""}
     </section>
 
@@ -282,58 +322,83 @@ function renderCompare(topic, data, s, picked) {
   </div>
   <div class="bar-fixed no-print"><div class="in">
     <p><b>${s.answered}곳 중 ${count}곳</b>이 ${esc(picked.name)}${josa(picked.name, "을", "를")} 꼽았습니다</p>
-    <a class="btn" href="${link("sheet", topic.id, q.question.slug, picked.slug)}">이 대조로 활동지 만들기</a>
+    <a class="btn" href="${link("sheet", week, topic.id, q.question.slug, picked.slug)}">이 대조로 활동지 만들기</a>
   </div></div>`;
   document.getElementById("grid").addEventListener("click", (ev) => {
     const b = ev.target.closest("button[data-e]");
-    if (b) history.replaceState(null, "", link("q", topic.id, q.question.slug, b.dataset.e)), render().then(() => {
-      document.querySelector(`#grid button[data-e="${CSS.escape(b.dataset.e)}"]`)?.focus();
+    if (!b) return;
+    const slug = b.dataset.e;
+    const open = [...document.querySelectorAll("details[open]")].map((d) => d.dataset.m);
+    history.replaceState(null, "", link("q", week, topic.id, q.question.slug, slug));
+    render().then(() => {
+      open.forEach((m) => document.querySelector(`details[data-m="${CSS.escape(m)}"]`)?.setAttribute("open", ""));
+      document.querySelector(`#grid button[data-e="${CSS.escape(slug)}"]`)?.focus();
+      // 화면을 새로 그려도 화면 낭독기가 바뀐 결과를 읽도록, 그리기 밖에 둔 알림 칸에 적는다
+      const live = document.getElementById("live");
+      if (live) live.textContent = document.querySelector(".bar-fixed p")?.textContent ?? "";
     });
   });
 }
 
-function renderSheet(topic, data, s, picked) {
+function renderSheet({ topic, week, s, picked, blind }) {
+  // 가리기: AI 이름 대신 가~바로 적어, 학생이 답만 보고 따져 보게 한다. 짝은 화면에만 보이고 인쇄되지 않는다.
+  const label = new Map(s.sheets.map((x, i) => [x.name, blind ? `AI ${"가나다라마바사아자차"[i] ?? i + 1}` : x.name]));
+  const nm = (x) => label.get(x.name);
   const q = s.q;
   const cells = (q.cells_4w?.cells ?? []).filter((c) => c.entity_id === picked.id);
   const src = sources(s.sheets).slice(0, 6);
-  // 1위가 서로 다른 두 답을 골라 앞부분을 싣는다
+  // 1위 묶음이 서로 겹치지 않는 두 답을 고른다. 없으면 1위가 같은 두 답을 싣고 질문을 바꾼다.
   const ok = s.sheets.filter((x) => x.ok);
+  const top = (x) => new Set(rankGroups(x)[0].map((e) => e.slug));
   const a = ok[0];
-  const b = ok.find((x) => x.entities[0].slug !== a.entities[0].slug) ?? ok[1];
+  const differ = a && ok.find((x) => x !== a && ![...top(x)].some((slug) => top(a).has(slug)));
+  const b = differ ?? ok[1];
   const lines = (n) => `<div class="lines">${'<span></span>'.repeat(n)}</div>`;
+  let n = 0;
+  const h = (text) => `<h2>${++n}. ${esc(text)}</h2>`;
   main.innerHTML = `<div class="paper">
-    <div class="tools no-print"><a href="${link("q", topic.id, q.question.slug, picked.slug)}">비교 화면으로</a>
+    <div class="tools no-print"><a href="${link("q", week, topic.id, q.question.slug, picked.slug)}">비교 화면으로</a>
       <button type="button" class="btn" id="print">인쇄하기</button></div>
+    <div class="opts no-print">
+      <a href="${link("sheet", week, topic.id, q.question.slug, picked.slug, !blind)}">${blind ? "AI 이름 보이기" : "AI 이름 가리기"}</a>
+      <p>굵은 질문은 눌러서 고쳐 쓸 수 있고, 고친 대로 인쇄됩니다.</p>
+      ${blind ? `<p class="key">교사용 짝: ${esc(s.sheets.map((x) => `${nm(x)} ${x.name}`).join(", "))}</p>` : ""}
+    </div>
     <header class="ph"><p>같은 질문, 다른 AI 활동지</p><p>___학년 ___반 이름 ________</p></header>
     <h1>“${esc(q.question.text)}”</h1>
     <p class="meta">${esc(fmtWeek(q.week_start))} 주에 AI ${s.sheets.length}곳에 똑같이 물은 결과입니다.</p>
 
-    <h2>1. AI마다 꼽은 순서</h2>
-    <table class="ptable"><thead><tr><th scope="col">AI</th><th scope="col">1위</th><th scope="col">2위</th><th scope="col">3위</th></tr></thead>
-    <tbody>${s.sheets.map((x) => `<tr><th scope="row">${esc(x.name)}</th>${[1, 2, 3].map((n) => `<td>${x.ok ? esc(atRank(x, n)) : n > 1 ? "" : "답 없음"}</td>`).join("")}</tr>`).join("")}</tbody></table>
-    <p class="ask">AI끼리 1위가 같은 것과 다른 것을 찾아 보세요. 왜 다르게 답했을까요?</p>${lines(3)}
+    ${h(ASKS[0])}
+    <table class="ptable"><thead><tr><th scope="col">AI</th><th scope="col">첫째</th><th scope="col">둘째</th><th scope="col">셋째</th></tr></thead>
+    <tbody>${s.sheets.map((x) => {
+      const g = x.ok ? rankGroups(x) : [];
+      return `<tr><th scope="row">${esc(nm(x))}</th>${[0, 1, 2].map((i) => `<td>${x.ok ? esc(groupNames(g[i])) : i ? "" : "답 없음"}</td>`).join("")}</tr>`;
+    }).join("")}</tbody></table>
+    <p class="small">답에 나온 차례입니다. 같은 차례로 꼽은 이름은 한 칸에 함께 적었습니다.</p>
+    <p class="ask" contenteditable="true">AI끼리 첫째가 같은 것과 다른 것을 찾아 보세요. 왜 다르게 답했을까요?</p>${lines(3)}
 
-    ${a && b ? `<h2>2. 두 AI의 답 일부</h2>
-    <div class="quotes"><blockquote><b>${esc(a.name)}</b> ${esc(excerpt(a.response.response_text))}</blockquote>
-    <blockquote><b>${esc(b.name)}</b> ${esc(excerpt(b.response.response_text))}</blockquote></div>
-    <p class="ask">두 답은 무엇을 기준으로 골랐나요? 답 속에서 기준을 말한 낱말에 밑줄을 그어 보세요.</p>${lines(2)}` : ""}
+    ${a && b ? `${h(differ ? ASKS[1] : "1위가 같은 두 답, 까닭도 같을까")}
+    <div class="quotes"><blockquote><b>${esc(nm(a))}</b> ${esc(excerpt(a.response.response_text))}</blockquote>
+    <blockquote><b>${esc(nm(b))}</b> ${esc(excerpt(b.response.response_text))}</blockquote></div>
+    <p class="ask" contenteditable="true">${differ ? "두 답은 무엇을 기준으로 골랐나요? 답 속에서 기준을 말한 낱말에 밑줄을 그어 보세요."
+      : "이 주에는 여섯 곳의 첫째가 모두 겹쳤습니다. 두 답이 그 이름을 꼽은 까닭은 같은가요? 까닭을 말한 낱말에 밑줄을 그어 보세요."}</p>${lines(2)}` : ""}
 
-    <h2>${a && b ? 3 : 2}. ${esc(picked.name)}${josa(picked.name, "은", "는")} 매주 나왔을까</h2>
-    <p>이번 주에는 ${s.answered}곳 중 ${picked.ranks.size}곳이 꼽았습니다. 4주 동안 물은 횟수 중 나온 횟수:</p>
+    ${h(ASKS[2])}
+    <p>${esc(picked.name)}: 이 주에는 ${s.answered}곳 중 ${picked.ranks.size}곳이 꼽았습니다. 4주 동안 물은 횟수 중 나온 횟수:</p>
     <p class="w4">${s.sheets.map((x) => {
       const c = cells.find((y) => y.model_id === x.model.model_id);
-      return `${esc(x.name)} ${c?.trials ? `${c.trials}번 중 ${c.mentions}번` : "기록 없음"}`;
+      return `${esc(nm(x))} ${c?.trials ? `${c.trials}번 중 ${c.mentions}번` : "기록 없음"}`;
     }).join("<span> / </span>")}</p>
-    <p class="ask">같은 질문인데 주마다 답이 달라진다면, AI 답을 수업 자료나 근거로 쓸 때 무엇을 함께 적어야 할까요?</p>${lines(2)}
+    <p class="ask" contenteditable="true">같은 질문인데 주마다 답이 달라진다면, AI 답을 수업 자료나 근거로 쓸 때 무엇을 함께 적어야 할까요?</p>${lines(2)}
 
-    <h2>${a && b ? 4 : 3}. 답이 근거로 든 출처</h2>
+    ${h(ASKS[3])}
     ${src.length ? `<table class="ptable srcs"><thead><tr><th scope="col">사이트와 그 사이트를 든 AI</th><th scope="col">종류</th><th scope="col">누가 썼을까</th></tr></thead>
-    <tbody>${src.map((d) => `<tr><td>${esc(d.domain)}<small>${esc([...d.by].join(", "))}</small></td><td>${esc(SOURCE_TYPES[d.type] ?? "분류 전")}</td><td></td></tr>`).join("")}</tbody></table>`
-      : "<p>이번 주 답들은 출처를 달지 않았습니다. 출처 없는 답은 어떻게 확인할 수 있을까요?</p>"}
-    <p class="ask">출처마다 개인 블로그, 회사, 언론, 공공 기관 중 누가 썼을지 적고, 광고일 수 있는 곳에 표시해 보세요.</p>
+    <tbody>${src.map((d) => `<tr><td>${esc(d.domain)}<small>${esc([...d.by].map((n) => label.get(n)).join(", "))}</small></td><td>${esc(SOURCE_TYPES[d.type] ?? "분류 전")}</td><td></td></tr>`).join("")}</tbody></table>`
+      : "<p>이 주의 답들은 출처를 달지 않았습니다. 출처 없는 답은 어떻게 확인할 수 있을까요?</p>"}
+    <p class="ask" contenteditable="true">출처마다 개인 블로그, 회사, 언론, 공공 기관 중 누가 썼을지 적고, 광고일 수 있는 곳에 표시해 보세요.</p>
 
-    <h2>${a && b ? 5 : 4}. 많이 나온 것이 좋은 것일까</h2>
-    <p class="ask">AI 답에 자주 나온 이름이 가장 좋거나 옳은 것이라고 할 수 있을까요? 내 생각과 그 까닭을 쓰세요.</p>${lines(5)}
+    ${h(ASKS[4])}
+    <p class="ask" contenteditable="true">AI 답에 자주 나온 이름이 가장 좋거나 옳은 것이라고 할 수 있을까요? 내 생각과 그 까닭을 쓰세요.</p>${lines(5)}
 
     <footer class="src">${sourceLine(q.week_start)}</footer>
   </div>`;
@@ -344,5 +409,5 @@ if (main) {
   window.addEventListener("hashchange", () => render().then(() => { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }));
   render();
 } else {
-  module.exports = { shape, atRank, sources, comparableWeeks, excerpt, answerHTML, josa, fmtWeek, surfaceName }; // node 시험용
+  module.exports = { shape, rankGroups, sources, comparableWeeks, excerpt, answerHTML, josa, fmtWeek, surfaceName }; // node 시험용
 }

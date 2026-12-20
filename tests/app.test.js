@@ -30,10 +30,11 @@ test("여러 AI가 꼽은 이름이 먼저, 같으면 평균 순위가 높은 �
   assert.strictEqual(s.entities[0].ranks.get("anthropic/claude-x"), 2);
 });
 
-test("공동 순위는 이름을 모두 적는다", () => {
+test("공동 순위는 한 묶음, 건너뛴 순위는 빈 묶음 없이 이어 적는다", () => {
   const s = app.shape(Q);
-  assert.strictEqual(app.atRank(s.sheets[1], 1), "나, 다");
-  assert.strictEqual(app.atRank(s.sheets[0], 3), "");
+  assert.deepStrictEqual(app.rankGroups(s.sheets[1]).map((g) => g.map((e) => e.slug)), [["나", "다"], ["가"]]);
+  const gap = { entities: [ent("a", 1), ent("b", 1), ent("c", 5), ent("d", 11)] };
+  assert.deepStrictEqual(app.rankGroups(gap).map((g) => g.length), [2, 1, 1]);
 });
 
 test("출처는 도메인별로 묶고 든 AI를 적는다", () => {
@@ -52,6 +53,11 @@ test("답 원문의 HTML은 글자로 바꾸고 고른 이름만 칠한다", () 
   const h = app.answerHTML('<img src=x onerror=alert(1)> **진화론**', "진화론");
   assert.ok(!h.includes("<img"));
   assert.ok(h.includes("<b><mark>진화론</mark></b>"));
+  // 영문 이름은 낱말 안에서 칠하지 않고, 태그 이름과 겹쳐도 태그가 깨지지 않는다
+  const c = app.answerHTML("**C** 와 CSS, C++", "C");
+  assert.strictEqual((c.match(/<mark>/g) || []).length, 2);
+  assert.ok(c.includes("<b><mark>C</mark></b>"));
+  assert.ok(!app.answerHTML("**굵게** 글", "b").includes("<<mark>"));
 });
 
 test("답 속 마크다운 표는 표로 그리고, 발췌에서는 뺀다", () => {
@@ -78,6 +84,7 @@ test("조사와 측정 주 표기", () => {
   assert.strictEqual(app.josa("Python", "을", "를"), "을");
   assert.strictEqual(app.josa("SQLD", "을", "를"), "를");
   assert.strictEqual(app.josa("C++", "을", "를"), "을(를)");
+  assert.strictEqual(app.josa("ITSub잇섭 (유튜브 채널)", "을", "를"), "을");
   assert.strictEqual(app.fmtWeek("2026-12-20"), "2026년 12월 20일~26일");
   assert.strictEqual(app.fmtWeek("2026-12-27"), "2026년 12월 27일~1월 2일");
 });

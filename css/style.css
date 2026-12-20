@@ -14,6 +14,7 @@ html, body { overflow-x: clip; }
 body { font-family: var(--font); color: var(--ink); background: var(--bg); line-height: 1.5; word-break: keep-all; overflow-wrap: anywhere; }
 a { color: var(--main); }
 :focus-visible { outline: 3px solid var(--main); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 8px; top: 8px; background: var(--bg); padding: 8px; z-index: 9; }
 main:focus { outline: none; }
@@ -45,6 +46,14 @@ h3 small { font-size: 13px; font-weight: 400; color: var(--sub); margin-left: 4p
 .firsts li span { color: var(--sub); }
 .firsts li b { text-align: right; }
 .teaser .btn { width: 100%; }
+.mini { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.mini .tq { margin-bottom: 4px; }
+.mini .meta { margin-bottom: 8px; }
+.mini td { text-align: left; }
+.mini th[scope="row"] { font-weight: 400; color: var(--sub); white-space: nowrap; }
+.asks { margin: 12px 0 0 20px; font-size: 14px; font-weight: 600; }
+.asks li { padding: 2px 0; }
+.sub { display: flex; align-items: center; justify-content: center; min-height: 48px; font-size: 15px; }
 .topic { margin-top: 24px; }
 .qs { list-style: none; margin-top: 4px; }
 .qs a { display: block; padding: 12px 0; min-height: 48px; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 16px; }
@@ -55,6 +64,8 @@ h3 small { font-size: 13px; font-weight: 400; color: var(--sub); margin-left: 4p
 /* 비교 화면 */
 .qtitle { margin-top: 8px; }
 .hint { font-size: 15px; margin: 12px 0; }
+.weeks { font-size: 14px; color: var(--sub); margin-top: 4px; }
+.weeks a, .weeks b { display: inline-block; padding: 8px 4px; }
 .hint b, mark { background: var(--mark); color: var(--ink); padding: 0 2px; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border-block: 1px solid var(--line); margin: 0 -16px; }
 @media (min-width: 600px) { .grid { grid-template-columns: repeat(3, 1fr); margin: 0; border: 1px solid var(--line); } }
@@ -103,11 +114,18 @@ td { text-align: center; }
 /* 활동지 */
 .paper { max-width: 720px; margin: 0 auto; padding: 16px; font-size: 15px; }
 .tools { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.opts { margin-bottom: 24px; padding: 12px; background: var(--soft); border-radius: 8px; font-size: 14px; }
+.opts a { display: inline-block; padding: 8px 0; font-weight: 600; }
+.opts .key { margin-top: 4px; font-weight: 600; }
+.small { font-size: 12px; color: var(--sub); margin-top: 4px; }
+.ask[contenteditable] { border-radius: 4px; }
+@media screen { .ask[contenteditable]:hover { background: var(--soft); } }
 .ph { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 13px; color: var(--sub); border-bottom: 2px solid var(--ink); padding-bottom: 6px; }
 .paper h1 { font-size: 22px; margin: 16px 0 4px; }
 .paper h2 { font-size: 16px; margin: 20px 0 6px; }
 .ptable th, .ptable td { border: 1px solid #b9c0c7; padding: 6px; text-align: left; vertical-align: top; }
 .ptable thead th { background: var(--soft); color: var(--ink); }
+.ptable th[scope="row"] { white-space: nowrap; }
 .srcs td:first-child { width: 50%; }
 .srcs td:last-child { width: 30%; }
 .srcs small { display: block; font-size: 12px; color: var(--sub); }
