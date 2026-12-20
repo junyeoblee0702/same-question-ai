@@ -1,13 +1,15 @@
 {
  "source": "GenRank.com",
- "fetched_at": "2026-12-20T17:40:18+00:00",
+ "fetched_at": "2026-12-20T17:51:11+00:00",
  "topics": [
   {
    "id": "discovery",
    "title": "세상을 바꾼 과학적 발견",
    "subject": "통합과학, 과학사",
    "week_start": "2026-12-20",
-   "file": "weeks/2026-12-20/discovery.json",
+   "weeks": [
+    "2026-12-20"
+   ],
    "questions": [
     {
      "slug": "scientific-discoveries-changed-world-ko",
@@ -20,7 +22,9 @@
    "title": "영향력 있는 과학자",
    "subject": "과학, 진로",
    "week_start": "2026-12-20",
-   "file": "weeks/2026-12-20/scientist.json",
+   "weeks": [
+    "2026-12-20"
+   ],
    "questions": [
     {
      "slug": "influential-scientists-alive-today-ko",
@@ -37,7 +41,9 @@
    "title": "배우기 좋은 외국어",
    "subject": "외국어, 진로",
    "week_start": "2026-12-20",
-   "file": "weeks/2026-12-20/language.json",
+   "weeks": [
+    "2026-12-20"
+   ],
    "questions": [
     {
      "slug": "useful-languages-learn-ko",
@@ -51,18 +57,16 @@
   },
   {
    "id": "coding",
-   "title": "코딩 첫 언어와 자격증",
-   "subject": "정보, 진로",
+   "title": "코딩 첫 언어",
+   "subject": "정보",
    "week_start": "2026-12-20",
-   "file": "weeks/2026-12-20/coding.json",
+   "weeks": [
+    "2026-12-20"
+   ],
    "questions": [
     {
      "slug": "learning-choose-general",
      "text": "코딩 처음 배울 때 어떤 언어가 좋아?"
-    },
-    {
-     "slug": "learning-best-general",
-     "text": "직장인이 따 두면 좋은 자격증 추천해 줘"
     }
    ]
   },
@@ -71,7 +75,9 @@
    "title": "진로 고민과 커리어 이론",
    "subject": "진로",
    "week_start": "2026-12-20",
-   "file": "weeks/2026-12-20/career.json",
+   "weeks": [
+    "2026-12-20"
+   ],
    "questions": [
     {
      "slug": "career-best-general-2",
@@ -84,7 +90,9 @@
    "title": "대학을 묻는 질문",
    "subject": "진로",
    "week_start": "2026-12-20",
-   "file": "weeks/2026-12-20/university.json",
+   "weeks": [
+    "2026-12-20"
+   ],
    "questions": [
     {
      "slug": "universities-world-ko",
@@ -101,7 +109,9 @@
    "title": "공부 앱 추천",
    "subject": "정보, 학습 습관",
    "week_start": "2026-12-20",
-   "file": "weeks/2026-12-20/studyapp.json",
+   "weeks": [
+    "2026-12-20"
+   ],
    "questions": [
     {
      "slug": "free-affordable-study-apps-ko",
@@ -118,7 +128,9 @@
    "title": "유튜브 채널 추천",
    "subject": "정보, 미디어 리터러시",
    "week_start": "2026-12-20",
-   "file": "weeks/2026-12-20/youtube.json",
+   "weeks": [
+    "2026-12-20"
+   ],
    "questions": [
     {
      "slug": "youtube-best-general",

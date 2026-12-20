@@ -57,6 +57,11 @@ class FetchTest(unittest.TestCase):
         self.assertEqual(fetch.latest_week(c), "2026-12-13")  # running인 주는 건너뜀
         self.assertIn(3, self.slept)
 
+    def test_retry_after_date_falls_back_to_10s(self):
+        c = self.client({"/runs": [http_error(429, "RATE_LIMITED", "Wed, 21 Oct 2026 07:28:00 GMT"), RUNS]})
+        self.assertEqual(fetch.latest_week(c), "2026-12-13")
+        self.assertIn(10, self.slept)
+
     def test_quota_exceeded_is_not_retried(self):
         c = self.client({"/runs": [http_error(429, "QUOTA_EXCEEDED", "999"), RUNS]})
         with self.assertRaises(fetch.ApiError):
@@ -73,7 +78,7 @@ class FetchTest(unittest.TestCase):
             self.assertEqual(fetch.run(c, [TOPIC], d), 1)
             self.assertFalse((d / "weeks" / "2026-12-13" / "science.json").exists())
             index = json.loads((d / "latest.json").read_text(encoding="utf-8"))
-            self.assertEqual(index["topics"][0]["file"], "weeks/2026-12-06/science.json")
+            self.assertEqual(index["topics"][0]["weeks"], ["2026-12-06"])
 
     def test_saves_week_and_skips_when_done(self):
         with tempfile.TemporaryDirectory() as d:

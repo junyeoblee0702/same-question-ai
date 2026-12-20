@@ -4,7 +4,7 @@
     {"id": "discovery", "title": "세상을 바꾼 과학적 발견", "subject": "통합과학, 과학사", "category": "concepts-science", "questions": ["scientific-discoveries-changed-world-ko"]},
     {"id": "scientist", "title": "영향력 있는 과학자", "subject": "과학, 진로", "category": "people-science", "questions": ["influential-scientists-alive-today-ko", "science-best-general"]},
     {"id": "language", "title": "배우기 좋은 외국어", "subject": "외국어, 진로", "category": "concepts-languages", "questions": ["useful-languages-learn-ko", "languages-best-general-2"]},
-    {"id": "coding", "title": "코딩 첫 언어와 자격증", "subject": "정보, 진로", "category": "activities-learning", "questions": ["learning-choose-general", "learning-best-general"]},
+    {"id": "coding", "title": "코딩 첫 언어", "subject": "정보", "category": "activities-learning", "questions": ["learning-choose-general"]},
     {"id": "career", "title": "진로 고민과 커리어 이론", "subject": "진로", "category": "concepts-career", "questions": ["career-best-general-2"]},
     {"id": "university", "title": "대학을 묻는 질문", "subject": "진로", "category": "orgs-education", "questions": ["universities-world-ko", "orgs-education-best-general-3"]},
     {"id": "studyapp", "title": "공부 앱 추천", "subject": "정보, 학습 습관", "category": "software-education-study", "questions": ["free-affordable-study-apps-ko", "study-apps-memorization-flashcard-review-ko"]},

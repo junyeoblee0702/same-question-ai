@@ -36,7 +36,7 @@ def load_key():
     if not key and env.exists():
         for line in env.read_text(encoding="utf-8").splitlines():
             if line.startswith("GENRANK_API_KEY="):
-                key = line.split("=", 1)[1].strip()
+                key = line.split("=", 1)[1].strip().strip("'\"")
     if not key.startswith("grk_"):
         sys.exit("GENRANK_API_KEY가 없습니다. .env.example을 .env로 복사해 키를 넣으세요.")
     return key
@@ -69,7 +69,8 @@ class Client:
                     code = ""
                 # 분당 한도와 일시 장애만 기다렸다 다시 한다. 하루 한도는 자정까지 풀리지 않는다.
                 if e.code in (429, 503) and code != "QUOTA_EXCEEDED" and attempt < 3:
-                    self.sleep(int(e.headers.get("Retry-After") or 10))
+                    wait = e.headers.get("Retry-After") or ""
+                    self.sleep(int(wait) if wait.isdigit() else 10)  # 날짜 꼴이나 빈 값이면 10초
                     continue
                 raise ApiError(f"{e.code} {code} {path}") from None
             except urllib.error.URLError as e:
@@ -93,10 +94,8 @@ def collect(client, topic, week):
         "source": "GenRank.com",
         "week_start": week,
         "topic": {k: topic[k] for k in ("id", "title", "subject")},
-        "rankings": client.get(f"/categories/{key}/rankings", week=week, limit=10),
+        # 화면이 쓰는 것만 받는다: 카테고리 순위 변화와 질문별 결과
         "history": client.get(f"/categories/{key}/history", weeks=8, top=5),
-        "matrix": client.get(f"/categories/{key}/matrix", limit=10),
-        "citations": client.get(f"/categories/{key}/citations", week=week, limit=10, urls=2),
         "questions": [client.get(f"/questions/{s}/results", week=week) for s in topic["questions"]],
     }
 
@@ -118,9 +117,9 @@ def write_index(data_dir, topics):
             saved = json.loads(files[-1].read_text(encoding="utf-8"))
             # 첫 화면이 주제 파일 여덟 개(각 200KB 안팎)를 다 받지 않도록 질문 글만 색인에 옮긴다
             questions = [{"slug": q["question"]["slug"], "text": q["question"]["text"]}
-                         for q in saved.get("questions", []) if "question" in q]
+                         for q in saved.get("questions", []) if "question" in q and q["question"]["slug"] in t["questions"]]
             items.append({"id": t["id"], "title": t["title"], "subject": t["subject"], "week_start": week,
-                          "file": f"weeks/{week}/{t['id']}.json", "questions": questions})
+                          "weeks": [f.parent.name for f in files], "questions": questions})
     save(data_dir / "latest.json", {
         "source": "GenRank.com",
         "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
