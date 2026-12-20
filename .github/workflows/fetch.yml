@@ -20,6 +20,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m unittest discover tests
+      - run: node --test tests/app.test.js
       - run: python scripts/fetch.py
         env:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
