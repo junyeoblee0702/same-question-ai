@@ -79,7 +79,9 @@ details { border-bottom: 1px solid var(--line); }
 summary { padding: 12px 0; min-height: 48px; cursor: pointer; font-weight: 600; }
 summary small { font-weight: 400; color: var(--sub); margin-left: 4px; }
 .answer { padding: 0 0 16px; font-size: 15px; }
-.answer p { margin-bottom: 8px; }
+.answer p { margin-bottom: 6px; }
+.answer table { margin: 8px 0; }
+.answer td { text-align: left; vertical-align: top; }
 .cites li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
 .cites b { font-weight: 600; }
 .domains { margin-top: 12px; }

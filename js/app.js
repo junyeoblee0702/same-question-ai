@@ -56,7 +56,7 @@ function fmtWeek(start) {
 
 function sourceLine(week) {
   return `출처: <a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a>, ${esc(fmtWeek(week))} 주 측정.
-    순서는 AI 답에 이름이 나온 차례일 뿐, 무엇이 더 좋은지를 뜻하지 않습니다.`;
+    순서와 횟수는 AI 답에 이름이 나온 차례와 횟수일 뿐, 좋고 나쁨을 뜻하지 않습니다.`;
 }
 
 // ---- 데이터 풀기 ----
@@ -110,6 +110,7 @@ function comparableWeeks(history) {
 
 function plainText(md) {
   return String(md ?? "")
+    .replace(/^\s*\|.*$/gm, "") // 마크다운 표 줄
     .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
     .replace(/\[\d+(,\s*\d+)*\]/g, "") // 답 속 출처 번호 [1]
     .replace(/[*_#>`]+/g, "")
@@ -132,7 +133,23 @@ function answerHTML(md, mark) {
     const re = new RegExp(esc(mark).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g");
     h = h.replace(re, (m) => `<mark>${m}</mark>`);
   }
-  return h.split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, "<br>")}</p>`).join("");
+  // 줄마다 문단으로, 마크다운 표(| 칸 | 칸 |)는 표로 그린다
+  const out = [];
+  let rows = [];
+  const flush = () => {
+    if (rows.length) out.push(`<div class="scroll"><table>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</table></div>`);
+    rows = [];
+  };
+  for (const line of h.split("\n")) {
+    if (/^\s*\|/.test(line)) {
+      if (!/^[\s|:-]+$/.test(line)) rows.push(line.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim()));
+      continue;
+    }
+    flush();
+    if (line.trim()) out.push(`<p>${line}</p>`);
+  }
+  flush();
+  return out.join("");
 }
 
 // ---- 화면 ----

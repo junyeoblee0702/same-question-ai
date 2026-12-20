@@ -54,6 +54,14 @@ test("답 원문의 HTML은 글자로 바꾸고 고른 이름만 칠한다", () 
   assert.ok(h.includes("<b><mark>진화론</mark></b>"));
 });
 
+test("답 속 마크다운 표는 표로 그리고, 발췌에서는 뺀다", () => {
+  const md = "앞 문장\n| 목표 | 언어 |\n|---|---|\n| 웹 | 자바스크립트 |\n뒤 문장";
+  const h = app.answerHTML(md);
+  assert.ok(h.includes("<td>웹</td><td>자바스크립트</td>"));
+  assert.ok(!h.includes("---"));
+  assert.strictEqual(app.excerpt(md), "앞 문장 뒤 문장");
+});
+
 test("발췌는 출처 번호를 지우고 문장 끝에서 자른다", () => {
   const t = "첫 문장은 충분히 길게 써서 사십 자를 넘기도록 만든 문장입니다.[1] 둘째 문장도 이어서 아주 길게 씁니다. 셋째 문장이 이어지고 또 이어지고 계속 이어집니다.";
   const e = app.excerpt(t, 80);
