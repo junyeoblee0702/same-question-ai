@@ -83,8 +83,18 @@ test("조사와 측정 주 표기", () => {
   assert.strictEqual(app.josa("스페인어", "을", "를"), "를");
   assert.strictEqual(app.josa("Python", "을", "를"), "을");
   assert.strictEqual(app.josa("SQLD", "을", "를"), "를");
-  assert.strictEqual(app.josa("C++", "을", "를"), "을(를)");
+  assert.strictEqual(app.josa("C++", "을", "를"), "를");
+  assert.strictEqual(app.josa("C#", "을", "를"), "을");
   assert.strictEqual(app.josa("ITSub잇섭 (유튜브 채널)", "을", "를"), "을");
   assert.strictEqual(app.fmtWeek("2026-12-20"), "2026년 12월 20일~26일");
   assert.strictEqual(app.fmtWeek("2026-12-27"), "2026년 12월 27일~1월 2일");
+});
+
+test("가리기 이름은 질문마다 섞이고, 같은 질문은 늘 같은 짝", () => {
+  const names = ["ChatGPT", "Claude", "Gemini", "구글 AI 개요", "네이버 AI 브리핑", "네이버 AI탭"];
+  const a = app.blindLabels(names, "q1"), b = app.blindLabels(names, "q1");
+  assert.deepStrictEqual([...a], [...b]);
+  assert.deepStrictEqual(new Set(a.values()).size, 6);
+  const orders = new Set(["q1", "q2", "q3", "q4", "q5"].map((k) => [...app.blindLabels(names, k).values()].join()));
+  assert.ok(orders.size > 1);
 });

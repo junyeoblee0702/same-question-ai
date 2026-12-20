@@ -39,7 +39,10 @@ function surfaceName(model) {
 
 // 받침이 있으면 앞 조사, 없으면 뒤 조사. 영문과 숫자는 끝 글자를 읽는 소리로 가린다(SQLD는 "디", Python은 "썬").
 function josa(word, withFinal, without) {
-  const last = word.replace(/\s*\([^)]*\)\s*$/, "").trim().slice(-1); // "ITSub잇섭 (유튜브 채널)"은 괄호 앞 글자로
+  let w = word.replace(/\s*\([^)]*\)\s*$/, "").trim(); // "ITSub잇섭 (유튜브 채널)"은 괄호 앞 글자로
+  if (w.endsWith("#")) return withFinal; // C#은 "샵"
+  if (w.endsWith("+")) return without; // C++은 "플러스"
+  const last = w.slice(-1);
   const code = last.charCodeAt(0) - 0xac00;
   if (code >= 0 && code <= 11171) return code % 28 ? withFinal : without;
   if (/[a-z0-9]/i.test(last)) return /[lmnr013678]/i.test(last) ? withFinal : without;
@@ -168,7 +171,7 @@ function answerHTML(md, mark) {
 // ---- 화면 ----
 
 // 활동지의 탐구 질문. 첫 화면 미리보기와 활동지 제목이 같은 글을 쓴다.
-const ASKS = ["AI마다 1위가 왜 다를까", "두 답은 무엇을 기준으로 골랐을까", "같은 이름이 매주 나왔을까", "답의 근거는 누가 쓴 글일까", "많이 나온 것이 좋은 것일까"];
+const ASKS = ["AI마다 첫째로 꼽은 것이 왜 다를까", "두 답은 무엇을 기준으로 골랐을까", "같은 이름이 매주 나왔을까", "답의 근거는 누가 쓴 글일까", "많이 나온 것이 좋은 것일까"];
 
 // 주소: #/q/<측정 주>/<주제>/<질문>/<고른 이름>. 주를 주소에 넣어, 다음 주에 데이터가 바뀌어도 교사가 나눠 준 링크는 같은 자료를 연다.
 function route() {
@@ -194,7 +197,7 @@ async function render() {
     const topic = index.topics.find((t) => t.id === r.topic);
     if (!topic) return fail("이 주제는 아직 자료가 없습니다.", true);
     // 주제와 주는 색인에 있는 값만 받는다(주소로 아무 파일이나 열지 않게)
-    if (!topic.weeks.includes(r.week)) return fail(`${fmtWeek(r.week)} 주 자료는 없습니다. 첫 화면에서 최근 주를 골라 주세요.`, true);
+    if (!topic.weeks.includes(r.week)) return fail(`${r.week} 주 자료는 없습니다. 첫 화면에서 최근 주를 골라 주세요.`, true);
     const data = await getJSON(`data/weeks/${r.week}/${topic.id}.json`);
     if (my !== renderSeq) return;
     const q = data.questions.find((x) => x.question.slug === r.slug);
@@ -248,7 +251,7 @@ async function renderHome(index) {
     box.innerHTML = `<div class="mini" aria-label="활동지 첫 부분">
         <p class="tq">“${esc(s.q.question.text)}”</p>
         <p class="meta">${esc(fmtWeek(s.q.week_start))} 주에 AI ${s.sheets.length}곳에 똑같이 물은 결과</p>
-        <table><thead><tr><th scope="col">AI</th><th scope="col">1위로 꼽은 것</th></tr></thead>
+        <table><thead><tr><th scope="col">AI</th><th scope="col">첫째로 꼽은 것</th></tr></thead>
         <tbody>${s.sheets.map((x) => `<tr><th scope="row">${esc(x.name)}</th><td>${x.ok ? esc(groupNames(rankGroups(x)[0])) : "답 없음"}</td></tr>`).join("")}</tbody></table>
         <ol class="asks">${ASKS.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>
       </div>
@@ -297,7 +300,7 @@ function renderCompare({ topic, week, data, s, picked }) {
 
     <section aria-labelledby="ans-h"><h2 id="ans-h">답 원문</h2>
       ${s.sheets.map((x) => x.ok ? `<details data-m="${esc(x.model.model_id)}"><summary>${esc(x.name)} <small>${esc(x.model.name)}</small></summary>
-        <div class="answer">${answerHTML(x.response.response_text, picked.name)}</div></details>` : "").join("")}
+        <div class="answer">${answerNote(x, picked)}</div></details>` : "").join("")}
     </section>
 
     <section aria-labelledby="src-h"><h2 id="src-h">답이 근거로 든 출처</h2>
@@ -340,9 +343,30 @@ function renderCompare({ topic, week, data, s, picked }) {
   });
 }
 
+// 꼽은 이름이 답 원문에 다른 표기로 나오면(예: '세균 이론'과 '세균설') 칠할 곳이 없다. 표기를 짐작해 바꾸지 않고 알린다.
+function answerNote(x, picked) {
+  const html = answerHTML(x.response.response_text, picked.name);
+  const missing = picked.ranks.has(x.model.model_id) && !html.includes("<mark>");
+  return (missing ? `<p class="note">이 답에는 ${esc(picked.name)}${josa(picked.name, "이", "가")} 다른 표기로 나옵니다.</p>` : "") + html;
+}
+
+// 가리기 이름: 질문마다 섞되, 같은 질문은 늘 같은 짝이 나오게 질문 slug로 순서를 정한다.
+function blindLabels(names, seed) {
+  let h = 0;
+  for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const letters = [..."가나다라마바사아자차"].slice(0, names.length);
+  for (let i = letters.length - 1; i > 0; i--) {
+    h = (h * 1103515245 + 12345) >>> 0;
+    const j = h % (i + 1);
+    [letters[i], letters[j]] = [letters[j], letters[i]];
+  }
+  return new Map(names.map((n, i) => [n, `AI ${letters[i] ?? i + 1}`]));
+}
+
 function renderSheet({ topic, week, s, picked, blind }) {
   // 가리기: AI 이름 대신 가~바로 적어, 학생이 답만 보고 따져 보게 한다. 짝은 화면에만 보이고 인쇄되지 않는다.
-  const label = new Map(s.sheets.map((x, i) => [x.name, blind ? `AI ${"가나다라마바사아자차"[i] ?? i + 1}` : x.name]));
+  const names = s.sheets.map((x) => x.name);
+  const label = blind ? blindLabels(names, s.q.question.slug) : new Map(names.map((n) => [n, n]));
   const nm = (x) => label.get(x.name);
   const q = s.q;
   const cells = (q.cells_4w?.cells ?? []).filter((c) => c.entity_id === picked.id);
@@ -362,7 +386,7 @@ function renderSheet({ topic, week, s, picked, blind }) {
     <div class="opts no-print">
       <a href="${link("sheet", week, topic.id, q.question.slug, picked.slug, !blind)}">${blind ? "AI 이름 보이기" : "AI 이름 가리기"}</a>
       <p>굵은 질문은 눌러서 고쳐 쓸 수 있고, 고친 대로 인쇄됩니다.</p>
-      ${blind ? `<p class="key">교사용 짝: ${esc(s.sheets.map((x) => `${nm(x)} ${x.name}`).join(", "))}</p>` : ""}
+      ${blind ? `<p class="key">교사용 짝: ${esc(s.sheets.map((x) => `${nm(x)} ${x.name}`).sort().join(", "))}</p>` : ""}
     </div>
     <header class="ph"><p>같은 질문, 다른 AI 활동지</p><p>___학년 ___반 이름 ________</p></header>
     <h1>“${esc(q.question.text)}”</h1>
@@ -374,14 +398,14 @@ function renderSheet({ topic, week, s, picked, blind }) {
       const g = x.ok ? rankGroups(x) : [];
       return `<tr><th scope="row">${esc(nm(x))}</th>${[0, 1, 2].map((i) => `<td>${x.ok ? esc(groupNames(g[i])) : i ? "" : "답 없음"}</td>`).join("")}</tr>`;
     }).join("")}</tbody></table>
-    <p class="small">답에 나온 차례입니다. 같은 차례로 꼽은 이름은 한 칸에 함께 적었습니다.</p>
+    <p class="small">답에 나온 차례입니다. 같은 차례로 꼽은 이름은 한 칸에 함께 적었고, 빈칸은 그 AI가 이름을 그만큼 들지 않은 것입니다.</p>
     <p class="ask" contenteditable="true">AI끼리 첫째가 같은 것과 다른 것을 찾아 보세요. 왜 다르게 답했을까요?</p>${lines(3)}
 
-    ${a && b ? `${h(differ ? ASKS[1] : "1위가 같은 두 답, 까닭도 같을까")}
+    ${a && b ? `${h(differ ? ASKS[1] : "첫째가 같은 두 답, 까닭도 같을까")}
     <div class="quotes"><blockquote><b>${esc(nm(a))}</b> ${esc(excerpt(a.response.response_text))}</blockquote>
     <blockquote><b>${esc(nm(b))}</b> ${esc(excerpt(b.response.response_text))}</blockquote></div>
     <p class="ask" contenteditable="true">${differ ? "두 답은 무엇을 기준으로 골랐나요? 답 속에서 기준을 말한 낱말에 밑줄을 그어 보세요."
-      : "이 주에는 여섯 곳의 첫째가 모두 겹쳤습니다. 두 답이 그 이름을 꼽은 까닭은 같은가요? 까닭을 말한 낱말에 밑줄을 그어 보세요."}</p>${lines(2)}` : ""}
+      : "이 주에는 답한 ${s.answered}곳의 첫째가 모두 겹쳤습니다. 두 답이 그 이름을 꼽은 까닭은 같은가요? 까닭을 말한 낱말에 밑줄을 그어 보세요."}</p>${lines(2)}` : ""}
 
     ${h(ASKS[2])}
     <p>${esc(picked.name)}: 이 주에는 ${s.answered}곳 중 ${picked.ranks.size}곳이 꼽았습니다. 4주 동안 물은 횟수 중 나온 횟수:</p>
@@ -403,11 +427,19 @@ function renderSheet({ topic, week, s, picked, blind }) {
     <footer class="src">${sourceLine(q.week_start)}</footer>
   </div>`;
   document.getElementById("print").addEventListener("click", () => window.print());
+  // 고쳐 쓴 질문은 이 탭이 열려 있는 동안 남긴다(이름 가리기를 바꿔 다시 그려도 그대로)
+  const key = `asks:${week}/${topic.id}/${q.question.slug}`;
+  const asks = [...main.querySelectorAll(".ask")];
+  const saved = JSON.parse(sessionStorage.getItem(key) ?? "{}");
+  asks.forEach((el, i) => { if (saved[i] != null) el.textContent = saved[i]; });
+  main.querySelector(".paper").addEventListener("input", () => {
+    sessionStorage.setItem(key, JSON.stringify(Object.fromEntries(asks.map((el, i) => [i, el.textContent]))));
+  });
 }
 
 if (main) {
   window.addEventListener("hashchange", () => render().then(() => { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }));
   render();
 } else {
-  module.exports = { shape, rankGroups, sources, comparableWeeks, excerpt, answerHTML, josa, fmtWeek, surfaceName }; // node 시험용
+  module.exports = { blindLabels, shape, rankGroups, sources, comparableWeeks, excerpt, answerHTML, josa, fmtWeek, surfaceName }; // node 시험용
 }
