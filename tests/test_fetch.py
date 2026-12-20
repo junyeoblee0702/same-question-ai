@@ -57,6 +57,11 @@ class FetchTest(unittest.TestCase):
         self.assertEqual(fetch.latest_week(c), "2026-12-13")  # running인 주는 건너뜀
         self.assertIn(3, self.slept)
 
+    def test_read_timeout_retries(self):
+        c = self.client({"/runs": [TimeoutError("read"), RUNS]})
+        self.assertEqual(fetch.latest_week(c), "2026-12-13")
+        self.assertIn(10, self.slept)
+
     def test_retry_after_date_falls_back_to_10s(self):
         c = self.client({"/runs": [http_error(429, "RATE_LIMITED", "Wed, 21 Oct 2026 07:28:00 GMT"), RUNS]})
         self.assertEqual(fetch.latest_week(c), "2026-12-13")

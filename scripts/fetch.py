@@ -10,6 +10,7 @@ GitHub Actions가 매일 한 번 돌리지만, 새로 끝난 주가 없으면 /r
     python scripts/fetch.py --questions KEY  # 그 카테고리의 질문 보기
 """
 import argparse
+import http.client
 import json
 import os
 import sys
@@ -73,11 +74,12 @@ class Client:
                     self.sleep(int(wait) if wait.isdigit() else 10)  # 날짜 꼴이나 빈 값이면 10초
                     continue
                 raise ApiError(f"{e.code} {code} {path}") from None
-            except urllib.error.URLError as e:
+            except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.IncompleteRead) as e:
+                # 연결뿐 아니라 응답을 읽다 끊기거나 늦어도 다시 한다
                 if attempt < 3:
                     self.sleep(10)
                     continue
-                raise ApiError(f"연결 실패 {path}: {e.reason}") from None
+                raise ApiError(f"연결 실패 {path}: {getattr(e, 'reason', e)}") from None
         raise ApiError(f"다시 해도 실패 {path}")
 
 
